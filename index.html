@@ -1,0 +1,2278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Теоретическая механика — VIP-exam (60 билетов) &amp; Galaxy Watch OLED</title>
+  <style>
+    /* ==========================================================================
+       VIP-EXAM DARK THEME + GALAXY WATCH PURE OLED (#000000) — 100% OFFLINE
+       ========================================================================== */
+    :root {
+      --bg-body: #090d16;
+      --bg-surface: #111827;
+      --bg-surface-2: #172033;
+      --bg-header: rgba(9, 13, 22, 0.92);
+      --border-subtle: #1f2937;
+      --border-highlight: #334155;
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --gold: #f59e0b;
+      --gold-soft: rgba(245, 158, 11, 0.14);
+      --gold-border: rgba(245, 158, 11, 0.35);
+      --cyan: #38bdf8;
+      --cyan-soft: rgba(56, 189, 248, 0.12);
+      --cyan-border: rgba(56, 189, 248, 0.35);
+      --teal: #2dd4bf;
+      --teal-soft: rgba(45, 212, 191, 0.12);
+      --teal-border: rgba(45, 212, 191, 0.35);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.14);
+      --green-border: rgba(34, 197, 94, 0.4);
+      --radius-xl: 16px;
+      --radius-lg: 12px;
+      --radius-md: 9px;
+      --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--font-sans);
+      background-color: var(--bg-body);
+      color: var(--text-primary);
+      line-height: 1.55;
+    }
+
+    body {
+      min-height: 100vh;
+      overflow-x: hidden;
+      background-color: var(--bg-body);
+    }
+
+    /* ==========================================================================
+       ШАПКА VIP-EXAM (ПК / СМАРТФОН)
+       ========================================================================== */
+    .vip-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-header);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border-subtle);
+      padding: 12px 16px;
+    }
+
+    .header-wrap {
+      max-width: 1180px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .header-row-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .vip-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .vip-crest {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #090d16;
+      font-weight: 900;
+      font-size: 12px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      box-shadow: 0 2px 10px rgba(245, 158, 11, 0.3);
+    }
+
+    .vip-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--text-primary);
+      letter-spacing: -0.2px;
+    }
+
+    .vip-subtitle {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .progress-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-highlight);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .progress-bar-mini {
+      width: 56px;
+      height: 6px;
+      background: #1e293b;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--gold), var(--green));
+      transition: width 0.25s ease;
+    }
+
+    .btn-watch {
+      cursor: pointer;
+      background: #000000;
+      color: var(--cyan);
+      border: 1px solid var(--cyan-border);
+      border-radius: 10px;
+      padding: 7px 13px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .btn-watch:hover {
+      background: #0a1424;
+      border-color: var(--cyan);
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.22);
+    }
+
+    .btn-watch:active {
+      transform: scale(0.97);
+    }
+
+    /* Панель поиска и фильтров */
+    .filter-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .search-wrapper {
+      position: relative;
+      flex: 1 1 250px;
+    }
+
+    .search-field {
+      width: 100%;
+      padding: 8px 34px 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-highlight);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .search-field::placeholder {
+      color: #64748b;
+    }
+
+    .search-field:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.15);
+    }
+
+    .clear-search-btn {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 15px;
+      cursor: pointer;
+      padding: 4px;
+      display: none;
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      cursor: pointer;
+      padding: 7px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-highlight);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      background: var(--bg-surface-2);
+      color: #fff;
+    }
+
+    .filter-btn.active[data-filter="all"] {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #090d16;
+    }
+
+    .filter-btn.active[data-filter="statics"] {
+      background: var(--cyan);
+      border-color: var(--cyan);
+      color: #090d16;
+    }
+
+    .filter-btn.active[data-filter="kinematics"] {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #090d16;
+    }
+
+    .filter-btn.active[data-filter="unlearned"] {
+      background: #ef4444;
+      border-color: #ef4444;
+      color: #ffffff;
+    }
+
+    /* ==========================================================================
+       ОСНОВНАЯ СЕТКА (НАВИГАТОР БИЛЕТОВ + РАЗВЁРНУТАЯ КАРТОЧКА / СПИСОК)
+       ========================================================================== */
+    .workspace {
+      max-width: 1180px;
+      margin: 18px auto 56px;
+      padding: 0 16px;
+      display: grid;
+      grid-template-columns: 290px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .workspace {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Боковая навигационная панель (сетка 1–30) */
+    .sidebar-panel {
+      position: sticky;
+      top: 118px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 16px;
+      box-shadow: var(--shadow-card);
+      max-height: calc(100vh - 134px);
+      overflow-y: auto;
+    }
+
+    @media (max-width: 900px) {
+      .sidebar-panel {
+        position: static;
+        max-height: none;
+      }
+    }
+
+    .sidebar-head {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--text-muted);
+      margin: 12px 0 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .sidebar-head:first-child {
+      margin-top: 0;
+    }
+
+    .sidebar-head span.sec-tag-s { color: var(--cyan); }
+    .sidebar-head span.sec-tag-k { color: var(--teal); }
+
+    .ticket-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 6px;
+    }
+
+    .ticket-cell {
+      height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--border-highlight);
+      background: var(--bg-surface-2);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.12s ease;
+    }
+
+    .ticket-cell:hover {
+      border-color: var(--gold);
+      color: #ffffff;
+    }
+
+    .ticket-cell.is-active {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: #090d16;
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.35);
+    }
+
+    .ticket-cell.is-learned:not(.is-active) {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: #4ade80;
+    }
+
+    /* Правая область: Режим тренажёра (Активный билет) + Полный каталог */
+    .content-area {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .view-mode-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 10px 14px;
+    }
+
+    .view-switcher {
+      display: flex;
+      gap: 6px;
+    }
+
+    .mode-pill {
+      cursor: pointer;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border-highlight);
+      background: var(--bg-surface-2);
+      color: var(--text-secondary);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .mode-pill.active {
+      background: var(--gold-soft);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    .trainer-nav-btns {
+      display: flex;
+      gap: 8px;
+    }
+
+    .nav-step-btn {
+      cursor: pointer;
+      padding: 6px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border-highlight);
+      background: var(--bg-surface-2);
+      color: var(--text-primary);
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.12s ease;
+    }
+
+    .nav-step-btn:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* Карточка билета (VIP-exam) */
+    .exam-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-card);
+      scroll-margin-top: 124px;
+      transition: border-color 0.2s ease;
+    }
+
+    .exam-card.featured-card {
+      border-color: var(--gold-border);
+    }
+
+    .exam-card.learned-card {
+      border-left: 4px solid var(--green);
+    }
+
+    .card-top-meta {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .sec-pill {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 7px;
+    }
+
+    .sec-pill.statics {
+      background: var(--cyan-soft);
+      color: var(--cyan);
+      border: 1px solid var(--cyan-border);
+    }
+
+    .sec-pill.kinematics {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border: 1px solid var(--teal-border);
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.35;
+    }
+
+    .btn-learn {
+      flex-shrink: 0;
+      cursor: pointer;
+      padding: 7px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--border-highlight);
+      background: var(--bg-surface-2);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.15s ease;
+    }
+
+    .btn-learn:hover {
+      border-color: var(--green);
+      color: #ffffff;
+    }
+
+    .btn-learn.is-checked {
+      background: var(--green-soft);
+      border-color: var(--green);
+      color: #4ade80;
+    }
+
+    /* Блок ключевой формулы */
+    .formula-panel {
+      background: #0b1324;
+      border: 1px solid var(--cyan-border);
+      border-left: 4px solid var(--cyan);
+      border-radius: var(--radius-lg);
+      padding: 12px 15px;
+      margin: 12px 0;
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--cyan);
+      line-height: 1.5;
+      overflow-x: auto;
+    }
+
+    .exam-card[data-section="kinematics"] .formula-panel {
+      background: #081a1c;
+      border-color: var(--teal-border);
+      border-left-color: var(--teal);
+      color: var(--teal);
+    }
+
+    /* Выжимка сути */
+    .essence-box {
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      margin-bottom: 12px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #fde68a;
+    }
+
+    /* Подробный разбор / вывод */
+    .card-body {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      line-height: 1.62;
+    }
+
+    .card-body ul {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    .card-body li {
+      margin-bottom: 6px;
+    }
+
+    .card-body b {
+      color: #ffffff;
+    }
+
+    .ascii-diagram {
+      margin-top: 12px;
+      padding: 10px 14px;
+      background: #060911;
+      border: 1px solid var(--border-highlight);
+      border-radius: var(--radius-md);
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--gold);
+      white-space: pre-wrap;
+      line-height: 1.45;
+    }
+
+    .empty-results {
+      text-align: center;
+      padding: 44px 20px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-xl);
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       УЛЬТРА-ТЁМНЫЙ РЕЖИМ «ДЛЯ ЧАСОВ (GALAXY WATCH OLED — #000000)»
+       ========================================================================== */
+    .watch-container {
+      display: none;
+    }
+
+    body.watch-mode {
+      background-color: #000000 !important;
+      color: #ffffff !important;
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    body.watch-mode .vip-header,
+    body.watch-mode .workspace {
+      display: none !important;
+    }
+
+    body.watch-mode .watch-container {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+      background-color: #000000;
+      color: #ffffff;
+      /* Оптимальные отступы для круглого экрана Galaxy Watch 360x360 и 450x450 */
+      padding: 14px 12px 72px 12px;
+    }
+
+    .watch-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      padding: 2px 4px 8px;
+      border-bottom: 1px solid #1f1f1f;
+      margin-bottom: 8px;
+    }
+
+    .watch-sec-tabs {
+      display: flex;
+      gap: 4px;
+      flex: 1;
+    }
+
+    .w-sec-pill {
+      flex: 1;
+      background: #0d0d0d;
+      color: #94a3b8;
+      border: 1px solid #262626;
+      border-radius: 999px;
+      padding: 7px 6px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .w-sec-pill.active[data-wsec="statics"] {
+      background: #071d36;
+      color: #38bdf8;
+      border-color: #38bdf8;
+    }
+
+    .w-sec-pill.active[data-wsec="kinematics"] {
+      background: #062926;
+      color: #2dd4bf;
+      border-color: #2dd4bf;
+    }
+
+    .w-num-picker-btn {
+      background: #121212;
+      color: #f59e0b;
+      border: 1px solid #333333;
+      border-radius: 999px;
+      padding: 7px 10px;
+      font-size: 13px;
+      font-weight: 900;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Выдвижная сетка номеров 1–30 на часах */
+    .watch-drawer {
+      display: none;
+      background: #000000;
+      padding: 4px 2px 10px;
+      border-bottom: 1px solid #262626;
+      margin-bottom: 8px;
+    }
+
+    .watch-drawer.is-open {
+      display: block;
+    }
+
+    .watch-grid-30 {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+    }
+
+    .w-cell {
+      height: 40px;
+      background: #0f0f0f;
+      color: #f8fafc;
+      border: 1px solid #292929;
+      border-radius: 10px;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .w-cell.active {
+      background: #f59e0b;
+      color: #000000;
+      border-color: #f59e0b;
+    }
+
+    .w-cell.learned:not(.active) {
+      border-color: #22c55e;
+      color: #4ade80;
+    }
+
+    /* Основной текст билета на часах */
+    .watch-ticket {
+      flex: 1;
+      padding: 2px 4px;
+    }
+
+    .w-meta-line {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .w-sec-label {
+      font-size: 13px;
+      font-weight: 900;
+      color: #f59e0b;
+      letter-spacing: 0.4px;
+    }
+
+    .w-check-btn {
+      background: #111111;
+      color: #9ca3af;
+      border: 1px solid #2e2e2e;
+      border-radius: 999px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .w-check-btn.checked {
+      background: #052e16;
+      color: #4ade80;
+      border-color: #22c55e;
+    }
+
+    .w-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .w-formula {
+      background: #061322;
+      border-left: 3px solid #38bdf8;
+      padding: 8px 10px;
+      margin-bottom: 10px;
+      font-size: 16px;
+      font-weight: 800;
+      color: #38bdf8;
+      line-height: 1.38;
+      border-radius: 6px;
+    }
+
+    .watch-ticket[data-wsec="kinematics"] .w-formula {
+      background: #051c1a;
+      border-left-color: #2dd4bf;
+      color: #2dd4bf;
+    }
+
+    .w-essence {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fbbf24;
+      line-height: 1.4;
+      margin-bottom: 10px;
+    }
+
+    .w-details {
+      font-size: 15px;
+      color: #e5e7eb;
+      line-height: 1.46;
+    }
+
+    .w-details ul {
+      padding-left: 16px;
+      margin-top: 4px;
+    }
+
+    .w-details li {
+      margin-bottom: 6px;
+    }
+
+    .w-details b {
+      color: #ffffff;
+    }
+
+    .w-diagram {
+      margin-top: 8px;
+      padding: 6px 8px;
+      background: #0c0c0c;
+      border-left: 2px solid #f59e0b;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: #fcd34d;
+      white-space: pre-wrap;
+    }
+
+    /* Нижняя фиксированная панель часов */
+    .watch-bottom {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 480px;
+      background: rgba(0, 0, 0, 0.96);
+      border-top: 1px solid #222222;
+      padding: 8px 14px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      z-index: 200;
+    }
+
+    .w-step-btn {
+      flex: 1;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid #333333;
+      background: #141414;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+
+    .w-step-btn:active {
+      background: #f59e0b;
+      color: #000000;
+    }
+
+    .w-pc-btn {
+      height: 44px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid #2e2e2e;
+      background: #0a0a0a;
+      color: #9ca3af;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       ШАПКА VIP-EXAM (ПК / СМАРТФОН)
+       ======================================================================== -->
+  <header class="vip-header">
+    <div class="header-wrap">
+      <div class="header-row-top">
+        <div class="vip-brand">
+          <span class="vip-crest">VIP-EXAM</span>
+          <div>
+            <div class="vip-title">Теоретическая механика: 60 билетов</div>
+            <div class="vip-subtitle">Статика (1–30) • Кинематика (1–30) • Шпаргалка и тренажёр</div>
+          </div>
+        </div>
+
+        <div class="header-tools">
+          <div class="progress-badge" title="Прогресс изучения сохраняется автоматически">
+            <span id="progressText">Выучено: 0 / 60</span>
+            <div class="progress-bar-mini">
+              <div class="progress-bar-fill" id="progressBarFill"></div>
+            </div>
+          </div>
+          <button type="button" class="btn-watch" id="openWatchModeBtn" title="Включить чёрный AMOLED-режим для Samsung Galaxy Watch">
+            ⌚ Режим часов
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-controls">
+        <div class="search-wrapper">
+          <input type="search" id="searchInput" class="search-field" placeholder="Поиск по билету, формуле или термину (Вариньон, Кориолис, МЦС, Виллис)...">
+          <button type="button" id="clearSearchBtn" class="clear-search-btn" title="Очистить">✕</button>
+        </div>
+
+        <div class="filter-group" id="filterGroup">
+          <button type="button" class="filter-btn active" data-filter="all">Все (60)</button>
+          <button type="button" class="filter-btn" data-filter="statics">Статика (30)</button>
+          <button type="button" class="filter-btn" data-filter="kinematics">Кинематика (30)</button>
+          <button type="button" class="filter-btn" data-filter="unlearned">Невыученные</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       РАБОЧАЯ ОБЛАСТЬ (СЕТКА БИЛЕТОВ + ТРЕНАЖЁР / КАТАЛОГ)
+       ======================================================================== -->
+  <main class="workspace">
+    <aside class="sidebar-panel" aria-label="Навигация по билетам 1–30">
+      <div class="sidebar-head">
+        <span class="sec-tag-s">Статика (1–30)</span>
+        <span id="statProgressLabel">0/30</span>
+      </div>
+      <div class="ticket-grid" id="gridStatics"></div>
+
+      <div class="sidebar-head">
+        <span class="sec-tag-k">Кинематика (1–30)</span>
+        <span id="kinProgressLabel">0/30</span>
+      </div>
+      <div class="ticket-grid" id="gridKinematics"></div>
+    </aside>
+
+    <section class="content-area">
+      <div class="view-mode-bar">
+        <div class="view-switcher">
+          <button type="button" class="mode-pill active" id="modeTrainerBtn">🎯 Тренажёр (1 билет)</button>
+          <button type="button" class="mode-pill" id="modeCatalogBtn">📚 Все билеты списком</button>
+        </div>
+
+        <div class="trainer-nav-btns" id="trainerNavBtns">
+          <button type="button" class="nav-step-btn" id="prevTicketBtn">◀ Предыдущий</button>
+          <button type="button" class="nav-step-btn" id="randomTicketBtn" title="Случайный невыученный билет">🎲 Случайный</button>
+          <button type="button" class="nav-step-btn" id="nextTicketBtn">Следующий ▶</button>
+        </div>
+      </div>
+
+      <div id="cardsMount"></div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       УЛЬТРА-ТЁМНЫЙ РЕЖИМ «GALAXY WATCH OLED (#000000)»
+       ======================================================================== -->
+  <div class="watch-container" id="watchContainer">
+    <div class="watch-top">
+      <div class="watch-sec-tabs">
+        <button type="button" class="w-sec-pill active" data-wsec="statics" id="wBtnStatics">Статика</button>
+        <button type="button" class="w-sec-pill" data-wsec="kinematics" id="wBtnKinematics">Кинемат.</button>
+      </div>
+      <button type="button" class="w-num-picker-btn" id="wToggleGridBtn" title="Открыть сетку номеров 1–30">№ 1/30 ▾</button>
+    </div>
+
+    <div class="watch-drawer" id="watchDrawer">
+      <div class="watch-grid-30" id="watchGrid30"></div>
+    </div>
+
+    <article class="watch-ticket" id="watchTicketMount"></article>
+
+    <nav class="watch-bottom" aria-label="Навигация на часах">
+      <button type="button" class="w-step-btn" id="wPrevBtn">◀ Пред</button>
+      <button type="button" class="w-pc-btn" id="wBackToPcBtn" title="Вернуться в обычный режим">ПК</button>
+      <button type="button" class="w-step-btn" id="wNextBtn">След ▶</button>
+    </nav>
+  </div>
+
+  <!-- ========================================================================
+       ПОЛНАЯ БАЗА 60 БИЛЕТОВ (СТАТИКА 1–30 + КИНЕМАТИКА 1–30) И ЛОГИКА
+       ======================================================================== -->
+  <script>
+    (function () {
+      "use strict";
+
+      /**
+       * База знаний из 60 билетов строго по утверждённой программе:
+       * Статика (1–30) и Кинематика (1–30)
+       */
+      const TICKETS = [
+        /* ==================== СТАТИКА (1–30) ==================== */
+        {
+          id: "S1", section: "statics", num: 1,
+          title: "Основные понятия статики (абсолютно твёрдое тело, сила, система сил, эквивалентность, уравновешенность)",
+          formula: "F⃗ — вектор силы (модуль, направление, точка приложения);   (F⃗₁, ..., F⃗ₙ) ~ R⃗",
+          essence: "Статика изучает условия равновесия абсолютно твёрдых тел под действием сил и правила преобразования систем сил.",
+          details: `<ul>
+            <li><b>Абсолютно твёрдое тело (АТТ)</b> — тело, расстояние между любыми двумя точками которого остаётся неизменным при любых силовых воздействиях.</li>
+            <li><b>Сила (F⃗)</b> — векторная мера механического взаимодействия тел. Полностью задаётся тремя элементами: <i>модулем</i>, <i>направлением</i> (линией действия и ориентацией) и <i>точкой приложения</i>.</li>
+            <li><b>Система сил</b> — совокупность нескольких сил {F⃗₁, F⃗₂, ..., F⃗ₙ}, действующих на данное тело.</li>
+            <li><b>Эквивалентные системы сил</b> — две системы сил, которые оказывают на свободное АТТ одинаковое механическое действие (могут заменять друг друга).</li>
+            <li><b>Равнодействующая сила (R⃗)</b> — одна сила, эквивалентная данной системе сил: R⃗ ~ {F⃗₁, F⃗₂, ..., F⃗ₙ}.</li>
+            <li><b>Уравновешенная (нулевая) система сил</b> — система сил, под действием которой свободное покоящееся АТТ остаётся в покое (R⃗ = 0).</li>
+          </ul>`
+        },
+        {
+          id: "S2", section: "statics", num: 2,
+          title: "Аксиомы статики (все 5 аксиом: инерции, уравновешенности двух сил, присоединения/отбрасывания, параллелограмма сил, действия и противодействия + принцип отвердевания)",
+          formula: "1) покой/равн.движ; 2) F⃗₁ = −F⃗₂; 3) ±(F⃗, −F⃗); 4) R⃗ = F⃗₁ + F⃗₂; 5) F⃗₁₂ = −F⃗₂₁ + отвердевание",
+          essence: "Пять основных аксиом статики, следствие о скольжении силы вдоль линии действия и принцип отвердевания деформируемых тел.",
+          details: `<ul>
+            <li><b>1. Аксиома инерции:</b> Под действием уравновешенной системы сил свободное АТТ находится в состоянии покоя или равномерного прямолинейного движения.</li>
+            <li><b>2. Аксиома уравновешенности двух сил:</b> Две силы, приложенные к АТТ, уравновешиваются тогда и только тогда, когда они равны по модулю (F₁ = F₂) и направлены по одной прямой в противоположные стороны.</li>
+            <li><b>3. Аксиома присоединения и отбрасывания уравновешенных сил:</b> Действие данной системы сил на АТТ не изменится, если к ней присоединить или отбросить уравновешенную систему сил. <i>Следствие:</i> точку приложения силы можно переносить в любую точку на линии её действия (сила — скользящий вектор).</li>
+            <li><b>4. Аксиома параллелограмма сил:</b> Равнодействующая двух сил, приложенных к телу в одной точке, приложена в той же точке и изображается диагональю параллелограмма, построенного на этих силах (R⃗ = F⃗₁ + F⃗₂).</li>
+            <li><b>5. Аксиома действия и противодействия:</b> Всякому действию одного тела на другое соответствует равное по модулю и противоположное по направлению противодействие вдоль той же прямой (F⃗₁₂ = −F⃗₂₁).</li>
+            <li><b>Принцип отвердевания:</b> Равновесие деформируемого тела не нарушится, если считать его затвердевшим (обратное утверждение неверно).</li>
+          </ul>`
+        },
+        {
+          id: "S3", section: "statics", num: 3,
+          title: "Связи и их реакции (гладкая поверхность, гибкая нить, стержень, цилиндрический шарнир, неподвижный сферический шарнир, жёсткая заделка)",
+          formula: "N⃗ ⊥ пов-ти;  T⃗ по нити;  S⃗ по стержню;  Цил.шарнир: X⃗,Y⃗;  Сфер.: X⃗,Y⃗,Z⃗;  Заделка: X⃗,Y⃗,M_z",
+          essence: "Связь ограничивает перемещения тела; её действие заменяется реакцией связи, направленной противоположно возможному перемещению.",
+          details: `<ul>
+            <li><b>Гладкая поверхность (опора):</b> реакция N⃗ направлена по общей нормали к соприкасающимся поверхностям в сторону тела.</li>
+            <li><b>Гибкая нерастяжимая нить:</b> реакция T⃗ направлена вдоль нити от тела к точке подвеса (работает только на растяжение).</li>
+            <li><b>Невесомый стержень (с шарнирами на концах):</b> реакция S⃗ направлена строго вдоль оси стержня (растяжение или сжатие).</li>
+            <li><b>Цилиндрический неподвижный шарнир:</b> запрещает поступательные перемещения в плоскости, перпендикулярной оси шарнира → 2 неизвестные составляющие реакции <b>X⃗, Y⃗</b> (подвижный каток — 1 реакция N⃗ ⊥ опорной плоскости).</li>
+            <li><b>Неподвижный сферический шарнир (и подпятник):</b> запрещает любые поступательные смещения в пространстве → 3 составляющие реакции <b>X⃗, Y⃗, Z⃗</b>.</li>
+            <li><b>Жёсткая заделка (защемление):</b> на плоскости запрещает 2 смещения и поворот → <b>X⃗, Y⃗</b> и реактивный момент <b>M_z</b> (в пространстве → X⃗, Y⃗, Z⃗ и M_x, M_y, M_z).</li>
+          </ul>`
+        },
+        {
+          id: "S4", section: "statics", num: 4,
+          title: "Сходящаяся система сил. Геометрический и аналитический способы сложения и условия равновесия (силовой многоугольник, проекции на оси)",
+          formula: "R⃗ = ∑ F⃗ᵢ;   R_x = ∑ F_ix,  R_y = ∑ F_iy,  R_z = ∑ F_iz;   Равновесие: ∑ F_ix = 0,  ∑ F_iy = 0,  ∑ F_iz = 0",
+          essence: "Сходящиеся силы пересекаются в одной точке; их равнодействующая находится по правилу многоугольника или через суммы проекций на оси.",
+          details: `<ul>
+            <li><b>Геометрический способ (правило силового многоугольника):</b> переносим все силы в точку пересечения O и последовательно откладываем векторы F⃗₁, F⃗₂, ..., F⃗ₙ друг за другом. Вектор R⃗, замыкающий многоугольник от начала F⃗₁ к концу F⃗ₙ, есть равнодействующая.</li>
+            <li><b>Аналитический способ:</b> проекция равнодействующей на любую ось равна алгебраической сумме проекций всех сил на эту ось:
+              R_x = ∑ F_ix,   R_y = ∑ F_iy,   R_z = ∑ F_iz;   модуль <b>R = √(R_x² + R_y² + R_z²)</b>.</li>
+            <li><b>Геометрическое условие равновесия:</b> силовой многоугольник должен быть <b>замкнутым</b> (R⃗ = 0).</li>
+            <li><b>Аналитические условия равновесия:</b>
+              • На плоскости (2 уравнения): <b>∑ F_ix = 0,   ∑ F_iy = 0</b>.
+              • В пространстве (3 уравнения): <b>∑ F_ix = 0,   ∑ F_iy = 0,   ∑ F_iz = 0</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S5", section: "statics", num: 5,
+          title: "Теорема о трёх непараллельных уравновешенных силах",
+          formula: "F⃗₁ + F⃗₂ + F⃗₃ = 0   ⇒   линии действия F⃗₁, F⃗₂, F⃗₃ компланарны и пересекаются в 1 точке O",
+          essence: "Если свободное АТТ находится в равновесии под действием трёх непараллельных сил, лежащих в одной плоскости, то линии их действия пересекаются в одной точке.",
+          details: `<ul>
+            <li><b>Доказательство:</b> так как силы F⃗₁ и F⃗₂ лежат в одной плоскости и не параллельны, их линии действия пересекаются в некоторой точке O. Перенесём F⃗₁ и F⃗₂ в точку O и сложим по аксиоме параллелограмма в равнодействующую R⃗₁₂, приложенную в O.</li>
+            <li>Тогда тело находится в равновесии под действием двух сил: R⃗₁₂ и F⃗₃. По 2-й аксиоме статики две силы уравновешиваются только тогда, когда лежат на одной прямой (R⃗₁₂ = −F⃗₃). Следовательно, линия действия третьей силы F⃗₃ обязательно проходит через точку O.</li>
+            <li><b>Практическая польза:</b> позволяет мгновенно определить неизвестное направление реакции шарнира, если известны линии действия двух других сил.</li>
+          </ul>`
+        },
+        {
+          id: "S6", section: "statics", num: 6,
+          title: "Момент силы относительно центра (точки) как вектор и как алгебраическая величина, плечо силы, свойства",
+          formula: "Вектор: m⃗_O(F⃗) = r⃗ × F⃗;     Алгебр. (на плоскости): m_O(F⃗) = ± F · h = ± 2·S_△ABO",
+          essence: "Момент силы относительно центра O характеризует её вращательное действие вокруг этой точки; равен произведению силы на плечо h.",
+          details: `<ul>
+            <li><b>Плечо силы (h):</b> кратчайшее расстояние (длина перпендикуляра) от центра O до линии действия силы.</li>
+            <li><b>Алгебраический момент (на плоскости):</b> <b>m_O(F⃗) = ± F · h</b>. Знак «+», если сила стремится повернуть тело вокруг O <i>против часовой стрелки</i>; знак «−» — <i>по часовой стрелке</i>. Геометрически |m_O(F⃗)| = 2·S_△ABO.</li>
+            <li><b>Векторный момент (в пространстве):</b> <b>m⃗_O(F⃗) = r⃗ × F⃗</b>, где r⃗ — радиус-вектор из центра O в точку приложения силы. Вектор m⃗_O перпендикулярен плоскости (O, F⃗) по правилу правого винта; модуль |m⃗_O| = r·F·sin α = F·h.</li>
+            <li><b>Свойства:</b>
+              1) Момент не меняется при переносе силы вдоль линии её действия.
+              2) m_O(F⃗) = 0 ⇔ F = 0 или линия действия силы проходит через центр O (h = 0).</li>
+          </ul>`
+        },
+        {
+          id: "S7", section: "statics", num: 7,
+          title: "Теорема Вариньона о моменте равнодействующей плоской системы сил",
+          formula: "m_O(R⃗) = ∑ m_O(F⃗ᵢ)     (в пространстве: m⃗_O(R⃗) = ∑ m⃗_O(F⃗ᵢ))",
+          essence: "Момент равнодействующей плоской системы сил относительно любого центра O равен алгебраической сумме моментов всех составляющих сил относительно того же центра.",
+          details: `<ul>
+            <li><b>Формулировка:</b> Если данная система сил {F⃗₁, F⃗₂, ..., F⃗ₙ} имеет равнодействующую R⃗, то для любого центра O справедливо равенство:
+              <b>m_O(R⃗) = m_O(F⃗₁) + m_O(F⃗₂) + ... + m_O(F⃗ₙ) = ∑ m_O(F⃗ᵢ)</b>.</li>
+            <li><b>Инженерный приём расчёта:</b> вместо вычисления сложного плеча наклонной силы F⃗ её раскладывают в точке приложения A(x, y) на ортогональные составляющие F⃗_x и F⃗_y и суммируют их моменты:
+              <b>m_O(F⃗) = m_O(F⃗_x) + m_O(F⃗_y) = x·F_y − y·F_x</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S8", section: "statics", num: 8,
+          title: "Пара сил и её момент. Вектор момента пары сил. Эквивалентность пар",
+          formula: "F⃗₁ = −F⃗₂,  d > 0;   Алгебр.: m = ± F · d;   Вектор: m⃗ = r⃗_BA × F⃗_A;   Эквив.: m⃗₁ = m⃗₂",
+          essence: "Пара сил — две равные по модулю, параллельные и противоположно направленные силы, не лежащие на одной прямой. Не имеет равнодействующей.",
+          details: `<ul>
+            <li><b>Плечо пары (d):</b> расстояние между линиями действия сил пары.</li>
+            <li><b>Алгебраический момент пары (на плоскости):</b> <b>m = ± F · d</b> («+» против часовой стрелки, «−» по часовой). Сумма моментов сил пары относительно <i>любого</i> центра O в её плоскости постоянна и равна m.</li>
+            <li><b>Вектор момента пары (в пространстве):</b> свободный вектор <b>m⃗</b>, перпендикулярный плоскости действия пары (по правилу правого винта) с модулем |m⃗| = F·d.</li>
+            <li><b>Теорема об эквивалентности пар:</b> две пары сил эквивалентны друг другу тогда и только тогда, когда их векторы моментов равны (<b>m⃗₁ = m⃗₂</b>; на плоскости: m₁ = m₂). Пару можно переносить в параллельную плоскость и менять F и d при сохранении произведения F·d и направления вращения.</li>
+          </ul>`
+        },
+        {
+          id: "S9", section: "statics", num: 9,
+          title: "Сложение пар сил. Условия равновесия системы пар сил",
+          formula: "Сложение: M⃗ = ∑ m⃗ᵢ  (на плоскости: M = ∑ mᵢ);     Равновесие: ∑ m⃗ᵢ = 0  (∑ mᵢ = 0)",
+          essence: "Система пар сил эквивалентна одной результирующей паре, момент которой равен сумме моментов слагаемых пар.",
+          details: `<ul>
+            <li><b>Теорема о сложении пар на плоскости:</b> система пар сил, расположенных в одной плоскости, эквивалентна одной паре в той же плоскости с алгебраическим моментом, равным алгебраической сумме моментов слагаемых пар: <b>M = ∑ mᵢ</b>.</li>
+            <li><b>Теорема о сложении пар в пространстве:</b> произвольная система пар сил в пространстве эквивалентна одной результирующей паре с вектором момента, равным геометрической сумме векторов моментов слагаемых пар: <b>M⃗ = ∑ m⃗ᵢ</b>.</li>
+            <li><b>Условие равновесия системы пар сил:</b>
+              • На плоскости: <b>∑ mᵢ = 0</b>.
+              • В пространстве: <b>∑ m⃗ᵢ = 0</b> ⇔ ∑ m_ix = 0, ∑ m_iy = 0, ∑ m_iz = 0.</li>
+          </ul>`
+        },
+        {
+          id: "S10", section: "statics", num: 10,
+          title: "Приведение силы к заданному центру (лемма Пуансо, присоединённая пара)",
+          formula: "Сила F⃗ в точке A  ~  Сила F⃗' = F⃗ в центре O  +  присоединённая пара с моментом m_O(F⃗)",
+          essence: "Лемма Пуансо: силу можно перенести параллельно самой себе в любой центр O, присоединив при этом пару с моментом, равным моменту этой силы относительно O.",
+          details: `<ul>
+            <li><b>Доказательство леммы Пуансо:</b> пусть сила F⃗ приложена в точке A. Приложим в произвольном центре O две уравновешенные силы F⃗' = F⃗ и F⃗'' = −F⃗ (по 3-й аксиоме статики действие на тело не изменится).</li>
+            <li>Тогда система трёх сил эквивалентна одной силе <b>F⃗' = F⃗</b>, приложенной в центре O, и <b>присоединённой паре сил (F⃗, F⃗'')</b>, момент которой равен моменту исходной силы относительно центра O: <b>m = m_O(F⃗)</b> (в пространстве m⃗ = m⃗_O(F⃗)).</li>
+            <li><b>Обратное утверждение:</b> силу F⃗ и пару с моментом m, лежащие в одной плоскости, всегда можно заменить одной силой F⃗, сдвинутой на расстояние d = |m| / F.</li>
+          </ul>`
+        },
+        {
+          id: "S11", section: "statics", num: 11,
+          title: "Приведение плоской системы произвольно расположенных сил к заданному центру (главный вектор и главный момент)",
+          formula: "R⃗' = ∑ F⃗ᵢ   (главный вектор);     M_O = ∑ m_O(F⃗ᵢ)   (главный момент в центре O)",
+          essence: "Основная теорема статики (Пуансо): произвольная плоская система сил приводится к центру O в виде одной силы R⃗' в центре O и одной пары с моментом M_O.",
+          details: `<ul>
+            <li><b>Алгоритм приведения:</b> применяя лемму Пуансо к каждой силе F⃗ᵢ системы, переносим все силы в центр O и получаем систему сходящихся в O сил и систему пар сил в той же плоскости.</li>
+            <li><b>Главный вектор (R⃗'):</b> геометрическая сумма всех сил системы <b>R⃗' = ∑ F⃗ᵢ</b> (проекции R'_x = ∑ F_ix, R'_y = ∑ F_iy). <i>Не зависит</i> от выбора центра приведения O (инвариант).</li>
+            <li><b>Главный момент (M_O):</b> алгебраическая сумма моментов всех сил системы относительно центра O: <b>M_O = ∑ m_O(F⃗ᵢ)</b>. <i>Зависит</i> от выбора центра O: при переносе центра из O в O₁ имеем M_O₁ = M_O + m_O₁(R⃗').</li>
+          </ul>`
+        },
+        {
+          id: "S12", section: "statics", num: 12,
+          title: "Частные случаи приведения плоской системы сил (равновесие, равнодействующая, пара сил)",
+          formula: "1) R'=0, M_O=0 (равновесие);  2) R'=0, M_O≠0 (пара M_O);  3) R'≠0 (равнодействующая R⃗ = R⃗')",
+          essence: "Любая плоская система сил сводится либо к равновесию, либо к одной паре сил, либо к одной равнодействующей силе.",
+          details: `<ul>
+            <li><b>1. Равновесие:</b> <b>R' = 0, M_O = 0</b>. Система сил уравновешена.</li>
+            <li><b>2. Одна пара сил:</b> <b>R' = 0, M_O ≠ 0</b>. Система приводится к одной паре с моментом M = M_O (в этом случае главный момент одинаков для любого центра O).</li>
+            <li><b>3. Одна равнодействующая (проходит через O):</b> <b>R' ≠ 0, M_O = 0</b>. Система сводится к одной силе R⃗ = R⃗', линия действия которой проходит через центр приведения O.</li>
+            <li><b>4. Одна равнодействующая (не проходит через O):</b> <b>R' ≠ 0, M_O ≠ 0</b>. Сила R⃗' и пара M_O заменяются одной равнодействующей R⃗ = R⃗', сдвинутой параллельно самой себе на плечо <b>d = |M_O| / R'</b> так, чтобы знак m_O(R⃗) совпадал со знаком M_O.</li>
+          </ul>`
+        },
+        {
+          id: "S13", section: "statics", num: 13,
+          title: "Уравнения равновесия плоской системы произвольно расположенных сил (основная форма и две дополнительные формы с ограничениями)",
+          formula: "1) ∑F_ix=0, ∑F_iy=0, ∑m_O=0;\n2) ∑m_A=0, ∑m_B=0, ∑F_ix=0 (x ∦⊥ AB);\n3) ∑m_A=0, ∑m_B=0, ∑m_C=0 (A,B,C не на 1 прямой)",
+          essence: "Равновесие плоской системы описывается тремя независимыми уравнениями в одной из трёх эквивалентных форм.",
+          details: `<ul>
+            <li><b>1-я форма (основная):</b> ∑ F_ix = 0,   ∑ F_iy = 0,   ∑ m_O(F⃗ᵢ) = 0. (Необходимое и достаточное условие R' = 0 и M_O = 0).</li>
+            <li><b>2-я форма (два момента и одна проекция):</b>
+              ∑ m_A(F⃗ᵢ) = 0,   ∑ m_B(F⃗ᵢ) = 0,   ∑ F_ix = 0.
+              <i>Ограничение:</i> ось проекций x <b>не должна быть перпендикулярна</b> прямой AB (иначе ненулевая равнодействующая, направленная вдоль AB, дала бы 0 во всех трёх уравнениях).</li>
+            <li><b>3-я форма (три уравнения моментов):</b>
+              ∑ m_A(F⃗ᵢ) = 0,   ∑ m_B(F⃗ᵢ) = 0,   ∑ m_C(F⃗ᵢ) = 0.
+              <i>Ограничение:</i> центры моментов A, B и C <b>не должны лежать на одной прямой</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S14", section: "statics", num: 14,
+          title: "Равновесие системы тел (метод расчленения, внутренние и внешние силы)",
+          formula: "Внутренние реакции в узле C: X⃗_C = −X⃗'_C,   Y⃗_C = −Y⃗'_C;     Всего уравнений: 3 · k",
+          essence: "Для определения всех реакций составной конструкции из k тел её расчленяют на отдельные тела, соблюдая закон равенства действия и противодействия.",
+          details: `<ul>
+            <li><b>Внешние силы и связи:</b> действуют на конструкцию со стороны неподвижного основания и внешней среды.</li>
+            <li><b>Внутренние силы и связи:</b> действуют между отдельными телами, входящими в составную систему (промежуточные шарниры, стержни, гладкие контакты). При разъединении тел в точке C реакции на первое и второе тело равны по модулю и противоположны по направлению (<b>R⃗_C = −R⃗'_C</b>).</li>
+            <li><b>Метод затвердевания:</b> рассматривая систему как единое затвердевшее тело (3 уравнения), можно найти внешние реакции, не затрагивая внутренние.</li>
+            <li><b>Метод расчленения:</b> систему разделяют на k отдельных тел; для каждого записывают 3 уравнения равновесия (итого 3k уравнений), что позволяет определить как внешние, так и внутренние реакции.</li>
+          </ul>`
+        },
+        {
+          id: "S15", section: "statics", num: 15,
+          title: "Статически определимые и статически неопределимые задачи статики",
+          formula: "Плоск.: n_неизв = 3;   Простр.: n_неизв = 6;   Ферма: m = 2n − 3 (простр.: m = 3n − 6)",
+          essence: "Задача статически определима, если число неизвестных реакций равно числу независимых уравнений равновесия АТТ (и нет лишних связей).",
+          details: `<ul>
+            <li><b>Статически определимая система:</b> все неизвестные реакции связей однозначно находятся из уравнений равновесия абсолютно твёрдого тела (3 уравнения для плоской задачи, 6 — для пространственной, 3k — для плоской системы из k тел).</li>
+            <li><b>Статически неопределимая система:</b> число неизвестных реакций превышает число независимых уравнений равновесия (имеются избыточные / лишние связи). Решается только с учётом упругих деформаций тел (в сопротивлении материалов).</li>
+            <li><b>Геометрически изменяемая система (механизм):</b> связей недостаточно (или они наложены мгновенно-изменяемо) — тело не может сохранять равновесие при произвольной нагрузке.</li>
+            <li><b>Критерий статической определимости фермы:</b> плоская ферма <b>m = 2n − 3</b>, пространственная ферма <b>m = 3n − 6</b> (m — стержни, n — узлы).</li>
+          </ul>`
+        },
+        {
+          id: "S16", section: "statics", num: 16,
+          title: "Момент силы относительно оси. Связь между моментом силы относительно точки и относительно оси, проходящей через эту точку",
+          formula: "m_z(F⃗) = m_O(F⃗_xy) = ± F_xy · h;     m_z(F⃗) = пр_z m⃗_O(F⃗) = m⃗_O(F⃗) · k⃗",
+          essence: "Момент силы относительно оси равен моменту проекции этой силы на перпендикулярную оси плоскость и равен проекции на эту ось векторного момента относительно любой точки оси.",
+          details: `<ul>
+            <li><b>Определение:</b> проведём плоскость Π ⊥ оси z в точке O. Спроектируем силу F⃗ на плоскость Π → вектор F⃗_xy. Тогда <b>m_z(F⃗) = m_O(F⃗_xy) = ± F_xy · h</b>.</li>
+            <li><b>Условия равенства нулю:</b> m_z(F⃗) = 0, если сила F⃗ <b>параллельна</b> оси z (F_xy = 0) или <b>пересекает</b> ось z (h = 0), то есть когда сила и ось лежат в одной плоскости.</li>
+            <li><b>Теорема о связи моментов:</b> алгебраический момент силы относительно оси z равен проекции на эту ось векторного момента той же силы относительно любой точки O, лежащей на оси z:
+              <b>m_z(F⃗) = пр_z m⃗_O(F⃗)</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S17", section: "statics", num: 17,
+          title: "Аналитические выражения моментов силы относительно декартовых координатных осей",
+          formula: "m_x(F⃗) = y·F_z − z·F_y;\nm_y(F⃗) = z·F_x − x·F_z;\nm_z(F⃗) = x·F_y − y·F_x",
+          essence: "Моменты силы относительно осей x, y, z являются координатами векторного момента m⃗_O(F⃗) = r⃗ × F⃗ в декартовом базисе.",
+          details: `<ul>
+            <li>Пусть сила F⃗(F_x, F_y, F_z) приложена в точке A(x, y, z). Тогда её радиус-вектор относительно начала координат O(0,0,0) равен r⃗ = x·i⃗ + y·j⃗ + z·k⃗.</li>
+            <li>Раскрывая определитель векторного произведения m⃗_O(F⃗) = r⃗ × F⃗:
+              m⃗_O = | i⃗   j⃗   k⃗ |
+                    | x   y   z | = i⃗(yF_z − zF_y) + j⃗(zF_x − xF_z) + k⃗(xF_y − yF_x).
+                    | F_x F_y F_z |</li>
+            <li>Так как m_x = пр_x m⃗_O, m_y = пр_y m⃗_O, m_z = пр_z m⃗_O, получаем формулы (с циклической перестановкой x → y → z → x):
+              • <b>m_x(F⃗) = y·F_z − z·F_y</b>;
+              • <b>m_y(F⃗) = z·F_x − x·F_z</b>;
+              • <b>m_z(F⃗) = x·F_y − y·F_x</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S18", section: "statics", num: 18,
+          title: "Приведение пространственной системы сил к заданному центру. Главный вектор и главный момент",
+          formula: "R⃗' = ∑ F⃗ᵢ;     M⃗_O = ∑ m⃗_O(F⃗ᵢ);     Инвариант: R⃗' · M⃗_O = const",
+          essence: "Произвольная пространственная система сил приводится к центру O в виде одной силы R⃗', приложенной в O, и одной пары сил с моментом M⃗_O.",
+          details: `<ul>
+            <li><b>Главный вектор (R⃗'):</b> R⃗' = ∑ F⃗ᵢ. Проекции: R'_x = ∑ F_ix, R'_y = ∑ F_iy, R'_z = ∑ F_iz. Модуль: <b>R' = √(R'_x² + R'_y² + R'_z²)</b>. Не зависит от выбора центра O.</li>
+            <li><b>Главный момент (M⃗_O):</b> M⃗_O = ∑ m⃗_O(F⃗ᵢ). Проекции: M_Ox = ∑ m_x(F⃗ᵢ), M_Oy = ∑ m_y(F⃗ᵢ), M_Oz = ∑ m_z(F⃗ᵢ). Модуль: <b>M_O = √(M_Ox² + M_Oy² + M_Oz²)</b>.</li>
+            <li><b>Динамический винт (динама):</b> в общем случае (R' ≠ 0, R⃗'·M⃗_O ≠ 0) система приводится к силе R⃗' на <i>центральной оси</i> и коллинеарному ей минимальному моменту M⃗_min.</li>
+            <li><b>Сведение к одной равнодействующей:</b> возможно только при R' ≠ 0 и условии ортогональности R⃗' ⊥ M⃗_O (или M_O = 0).</li>
+          </ul>`
+        },
+        {
+          id: "S19", section: "statics", num: 19,
+          title: "Уравнения равновесия пространственной системы произвольно расположенных сил (6 уравнений)",
+          formula: "∑ F_ix = 0,   ∑ F_iy = 0,   ∑ F_iz = 0,\n∑ m_x(F⃗ᵢ) = 0,   ∑ m_y(F⃗ᵢ) = 0,   ∑ m_z(F⃗ᵢ) = 0",
+          essence: "Для равновесия пространственной системы сил необходимо и достаточно, чтобы главный вектор и главный момент равнялись нулю (6 скалярных уравнений).",
+          details: `<ul>
+            <li>Из векторных условий равновесия R⃗' = 0 и M⃗_O = 0 следуют <b>шесть</b> независимых скалярных уравнений:</li>
+            <li><b>Три уравнения проекций</b> на координатные оси x, y, z:
+              1) ∑ F_ix = 0;   2) ∑ F_iy = 0;   3) ∑ F_iz = 0.</li>
+            <li><b>Три уравнения моментов</b> относительно координатных осей x, y, z:
+              4) ∑ m_x(F⃗ᵢ) = 0;   5) ∑ m_y(F⃗ᵢ) = 0;   6) ∑ m_z(F⃗ᵢ) = 0.</li>
+            <li><b>Рекомендация для задач:</b> направляйте оси моментов так, чтобы они пересекали или были параллельны наибольшему числу неизвестных реакций (тогда их моменты обнуляются). Система позволяет определить до <b>6 неизвестных</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S20", section: "statics", num: 20,
+          title: "Частные случаи равновесия пространственной системы сил (сходящиеся, параллельные, плоские)",
+          formula: "Сход.: ∑F_x=∑F_y=∑F_z=0;\nПаралл. z: ∑F_z=0, ∑m_x=0, ∑m_y=0;\nПлоск. xy: ∑F_x=0, ∑F_y=0, ∑m_z=0",
+          essence: "В частных случаях расположения сил часть из 6 общих уравнений превращается в тождества 0 ≡ 0, и остаётся по 3 независимых уравнения.",
+          details: `<ul>
+            <li><b>1. Пространственная система сходящихся сил:</b> если центр O выбрать в точке пересечения сил, все моменты m_x = m_y = m_z ≡ 0. Остаётся <b>3 уравнения</b>:
+              <b>∑ F_ix = 0,   ∑ F_iy = 0,   ∑ F_iz = 0</b>.</li>
+            <li><b>2. Пространственная система параллельных сил (F⃗ᵢ ∥ z):</b> проекции F_ix = F_iy ≡ 0 и моменты m_z ≡ 0. Остаётся <b>3 уравнения</b>:
+              <b>∑ F_iz = 0,   ∑ m_x(F⃗ᵢ) = 0,   ∑ m_y(F⃗ᵢ) = 0</b>.</li>
+            <li><b>3. Силы, расположенные в одной плоскости (Oxy):</b> проекции F_iz ≡ 0 и моменты m_x = m_y ≡ 0. Остаётся <b>3 уравнения</b>:
+              <b>∑ F_ix = 0,   ∑ F_iy = 0,   ∑ m_z(F⃗ᵢ) = 0</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S21", section: "statics", num: 21,
+          title: "Трение скольжения. Законы Кулона-Амонтона. Угол и конус трения. Самоторможение",
+          formula: "0 ≤ F_сц ≤ F_пр = f₀ · N;   F_тр = f · N;   tg φ₀ = f₀;   Самоторможение: α ≤ φ₀",
+          essence: "Сила трения покоя препятствует сдвигу и ограничена пределом f₀·N. Если активная сила лежит внутри конуса трения (α ≤ φ₀), наступает самоторможение.",
+          details: `<ul>
+            <li><b>Законы Кулона-Амонтона:</b>
+              1) При равновесии сила трения покоя (сцепления) равна по модулю сдвигающей силе и меняется в пределах <b>0 ≤ F_сц ≤ F_пр</b>.
+              2) Предельная сила трения покоя пропорциональна нормальной реакции опоры N: <b>F_пр = f₀ · N</b> (f₀ — коэффициент трения покоя).
+              3) При скольжении <b>F_тр = f · N</b> (обычно f ≤ f₀) и не зависит от площади контакта.</li>
+            <li><b>Угол трения (φ₀):</b> наибольший угол отклонения полной реакции поверхности R⃗ = N⃗ + F⃗_тр от нормали n⃗: <b>tg φ₀ = F_пр / N = f₀</b>.</li>
+            <li><b>Конус трения и явление самоторможения:</b> конус с углом 2φ₀ при вершине вокруг нормали. Если равнодействующая всех активных сил Q⃗ приложена к телу под углом <b>α ≤ φ₀</b> к нормали (внутри конуса трения), тело останется в покое при <i>любой</i> сколь угодно большой величине силы Q (самоторможение клина, винта, домкрата).</li>
+          </ul>`
+        },
+        {
+          id: "S22", section: "statics", num: 22,
+          title: "Трение качения. Момент трения качения и коэффициент трения качения",
+          formula: "0 ≤ M_к ≤ M_пр = k · N;     F_тр.к = (k / R) · N   (k имеет размерность длины [м])",
+          essence: "При качении из-за упругого смятия опоры нормальная реакция смещается вперёд на плечо k, создавая момент сопротивления качению M_пр = k·N.",
+          details: `<ul>
+            <li><b>Механизм возникновения:</b> при сжатии катка радиуса R и опорной поверхности впереди точки контакта возникает валик деформации; равнодействующая нормальных реакций N⃗ сдвигается вперёд на величину <b>k</b> от вертикального диаметра.</li>
+            <li><b>Коэффициент трения качения (k):</b> плечо смещения реакции, имеющее размерность <b>длины</b> [м, см, мм].</li>
+            <li><b>Момент трения качения:</b> в покое 0 ≤ M_к ≤ M_пр, где предельный момент сопротивления качению равен <b>M_пр = k · N</b>.</li>
+            <li><b>Сила трения качения:</b> минимальная горизонтальная сила P, приложенная к центру колеса радиуса R для начала качения: P·R = k·N ⇒ <b>F_тр.к = (k / R) · N</b>. Так как k ≪ R, трение качения во много раз меньше трения скольжения.</li>
+          </ul>`
+        },
+        {
+          id: "S23", section: "statics", num: 23,
+          title: "Центр параллельных сил (определение и формулы координат)",
+          formula: "r⃗_C = (∑ Fᵢ · r⃗ᵢ) / (∑ Fᵢ);     x_C = ∑ Fᵢ xᵢ / R,   y_C = ∑ Fᵢ yᵢ / R,   z_C = ∑ Fᵢ zᵢ / R",
+          essence: "Центр параллельных сил — неизменная точка C, через которую проходит линия действия равнодействующей системы параллельных сил при любом их одновременном повороте.",
+          details: `<ul>
+            <li><b>Определение:</b> пусть к точкам Aᵢ(xᵢ, yᵢ, zᵢ) твёрдого тела приложена система параллельных сил F⃗ᵢ = Fᵢ · e⃗ одного направления (где R = ∑ Fᵢ ≠ 0). Точка C(x_C, y_C, z_C), через которую проходит равнодействующая R⃗ при любом повороте вектора e⃗, называется <b>центром параллельных сил</b>.</li>
+            <li><b>Вывод формул:</b> приравнивая момент равнодействующей m⃗_O(R⃗) = r⃗_C × R⃗ сумме моментов составляющих сил ∑ (r⃗ᵢ × F⃗ᵢ), получаем:
+              <b>r⃗_C = (∑ Fᵢ · r⃗ᵢ) / (∑ Fᵢ)</b>.</li>
+            <li><b>Декартовы координаты центра параллельных сил:</b>
+              <b>x_C = ∑ Fᵢ xᵢ / ∑ Fᵢ,     y_C = ∑ Fᵢ yᵢ / ∑ Fᵢ,     z_C = ∑ Fᵢ zᵢ / ∑ Fᵢ</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S24", section: "statics", num: 24,
+          title: "Центр тяжести твёрдого тела. Координаты центра тяжести однородного тела (объём, площадь, линия)",
+          formula: "Объём: x_C = ∑ Vᵢ xᵢ / V;     Площадь: x_C = ∑ Sᵢ xᵢ / S;     Линия: x_C = ∑ Lᵢ xᵢ / L",
+          essence: "Центр тяжести (ЦТ) — центр параллельных сил тяжести частиц тела. Для однородного тела координаты ЦТ зависят только от его геометрической формы.",
+          details: `<ul>
+            <li><b>Общие формулы ЦТ (через веса Pᵢ или массы mᵢ):</b>
+              x_C = ∑ Pᵢ xᵢ / P,   y_C = ∑ Pᵢ yᵢ / P,   z_C = ∑ Pᵢ zᵢ / P   (где P = ∑ Pᵢ).</li>
+            <li><b>Однородное трёхмерное тело (удельный вес γ = const, Pᵢ = γ·Vᵢ):</b>
+              <b>x_C = ∑ Vᵢ xᵢ / V,   y_C = ∑ Vᵢ yᵢ / V,   z_C = ∑ Vᵢ zᵢ / V</b>.</li>
+            <li><b>Однородная тонкая пластина (толщина δ = const, Vᵢ = δ·Sᵢ):</b>
+              <b>x_C = ∑ Sᵢ xᵢ / S,   y_C = ∑ Sᵢ yᵢ / S</b>.</li>
+            <li><b>Однородный тонкий стержень / проволока (сечение A = const, Vᵢ = A·Lᵢ):</b>
+              <b>x_C = ∑ Lᵢ xᵢ / L,   y_C = ∑ Lᵢ yᵢ / L,   z_C = ∑ Lᵢ zᵢ / L</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S25", section: "statics", num: 25,
+          title: "Способы определения координат центра тяжести (разбиение, отрицательные площади/массы, симметрия, интегрирование)",
+          formula: "Разбиение: x_C = ∑ Sᵢ xᵢ / ∑ Sᵢ;   Вырезы: x_C = (S₁x₁ − S₂x₂)/(S₁ − S₂);   Интегр.: x_C = (1/V)∫ x dV",
+          essence: "Четыре основных практических способа нахождения ЦТ сложных тел и плоских сечений.",
+          details: `<ul>
+            <li><b>1. Метод симметрии:</b> если однородное тело имеет плоскость, ось или центр симметрии, то его центр тяжести лежит соответственно в этой плоскости, на этой оси или в центре симметрии.</li>
+            <li><b>2. Метод разбиения:</b> сложное тело разбивают на конечное число простых геометрических элементов (прямоугольники, треугольники, круги) с известными площадями Sᵢ и координатами ЦТ (xᵢ, yᵢ), после чего суммируют по формулам ЦТ.</li>
+            <li><b>3. Метод отрицательных площадей (вырезов):</b> частный случай разбиения для тел с отверстиями или вырезами. Целое тело берут со знаком «+» (S₁), а вырезанную часть — со знаком «−» (−S₂): <b>x_C = (S₁x₁ − S₂x₂) / (S₁ − S₂)</b>.</li>
+            <li><b>4. Метод интегрирования:</b> для тел криволинейной формы переходят от сумм к интегралам:
+              <b>x_C = (1/V) ∫_V x dV,   y_C = (1/V) ∫_V y dV,   z_C = (1/V) ∫_V z dV</b>.</li>
+          </ul>`
+        },
+        {
+          id: "S26", section: "statics", num: 26,
+          title: "Центры тяжести простейших однородных фигур (треугольник, круговой сектор, дуга окружности, пирамида/конус)",
+          formula: "Треуг.: h/3;  Сектор: (2R/3)·(sin α / α);  Дуга: R·(sin α / α);  Пирамида/конус: h/4 от осн.",
+          essence: "Опорные формулы положения центров тяжести базовых геометрических фигур и тел.",
+          details: `<ul>
+            <li><b>Треугольник:</b> на пересечении медиан — на расстоянии <b>h / 3</b> от основания (и 2h/3 от вершины).</li>
+            <li><b>Круговой сектор (радиус R, центральный угол 2α):</b> на оси симметрии на расстоянии <b>x_C = (2/3) · R · (sin α / α)</b> от центра круга.
+              <i>Для полукруга (α = π/2):</i> <b>y_C = 4R / (3π) ≈ 0,424 R</b>.</li>
+            <li><b>Дуга окружности (радиус R, центральный угол 2α):</b> на оси симметрии на расстоянии <b>x_C = R · (sin α / α)</b> от центра.
+              <i>Для полуокружности (α = π/2):</i> <b>y_C = 2R / π ≈ 0,637 R</b>.</li>
+            <li><b>Пирамида и круговой конус:</b> на прямой, соединяющей вершину с ЦТ основания, на расстоянии <b>h / 4</b> от основания.</li>
+          </ul>`
+        },
+        {
+          id: "S27", section: "statics", num: 27,
+          title: "Распределённые нагрузки и их приведение к равнодействующей (равномерная, треугольная, трапециевидная)",
+          formula: "Равн.: Q = q·l (l/2);  Треуг.: Q = ½q·l (l/3 от max);  Трапеция: Q₁ = q₁·l (l/2) + Q₂ = ½(q₂−q₁)l (l/3)",
+          essence: "Непрерывная распределённая нагрузка q(x) [Н/м] при расчёте реакций опор заменяется равнодействующей Q, равной площади грузовой эпюры и приложенной в её ЦТ.",
+          details: `<ul>
+            <li><b>Равномерно распределённая (q = const на длине l):</b>
+              Модуль <b>Q = q · l</b>, приложена в <b>середине участка (l/2)</b>.</li>
+            <li><b>Треугольная (меняется от 0 до q_max на длине l):</b>
+              Модуль <b>Q = ½ q_max · l</b>, приложена на расстоянии <b>l/3 от большего основания</b> (2l/3 от вершины).</li>
+            <li><b>Трапециевидная (меняется от q₁ до q₂ на длине l):</b>
+              Удобно разбить на прямоугольник (интенсивность q₁) и треугольник (высота q₂ − q₁), заменив двумя параллельными силами:
+              <b>Q₁ = q₁ · l</b> (на расстоянии l/2) и <b>Q₂ = ½ (q₂ − q₁) · l</b> (на расстоянии l/3 от стороны q₂), либо одной равнодействующей Q = ½(q₁ + q₂)·l в ЦТ трапеции.</li>
+          </ul>`,
+          schema: "Равномерная:  ↓↓↓↓↓↓↓ q   =>  Q = q·l (на l/2)\nТреугольная:  ▁▂▃▄▅▆▇ q   =>  Q = ½q·l (на l/3 от края q)"
+        },
+        {
+          id: "S28", section: "statics", num: 28,
+          title: "Балки и виды опор (шарнирно-неподвижная, шарнирно-подвижная, жёсткая заделка)",
+          formula: "Подвижная опора: 1 реакция (N⃗);   Неподвижная опора: 2 (X⃗, Y⃗);   Заделка: 3 (X⃗, Y⃗, M_z)",
+          essence: "Балка — брус, работающий преимущественно на изгиб. Классификация балок зависит от комбинации трёх основных типов опор.",
+          details: `<ul>
+            <li><b>1. Шарнирно-подвижная опора (каток):</b> допускает поворот сечения и смещение вдоль опорной плоскости. Возникает <b>1 неизвестная реакция N⃗</b>, направленная перпендикулярно опорной плоскости.</li>
+            <li><b>2. Шарнирно-неподвижная опора:</b> допускает свободный поворот сечения балки, но запрещает любые линейные смещения в плоскости. Возникают <b>2 неизвестные составляющие реакции: X⃗ и Y⃗</b>.</li>
+            <li><b>3. Жёсткая заделка (защемление):</b> полностью запрещает как линейные перемещения, так и поворот опорного сечения балки. Возникают <b>3 неизвестные реакции: силы X⃗, Y⃗ и реактивный момент M_z</b>.</li>
+            <li><b>Основные статически определимые балки:</b>
+              • <i>Двухопорная балка</i> (шарнирно-неподвижная + шарнирно-подвижная опора, 2 + 1 = 3 реакции);
+              • <i>Консольная балка</i> (один конец в жёсткой заделке, второй свободный, 3 реакции).</li>
+          </ul>`
+        },
+        {
+          id: "S29", section: "statics", num: 29,
+          title: "Фермы. Определение усилий в стержнях методом вырезания узлов и методом сечений (Риттера)",
+          formula: "Узел: ∑ F_ix = 0,  ∑ F_iy = 0 (≤ 2 неизв.);     Сечение Риттера: ∑ m_C = 0 (≤ 3 стержней)",
+          essence: "Ферма — геометрически неизменяемая стержневая система с шарнирными узлами и нагрузкой только в узлах; все стержни работают только на растяжение или сжатие.",
+          details: `<ul>
+            <li><b>Основные допущения:</b> стержни прямолинейны и невесомы, соединены идеальными шарнирами в узлах, внешние силы приложены только в узлах ⇒ в каждом стержне действует только продольное усилие Sᵢ (принято направлять <i>от узла</i> — гипотеза растяжения; знак «−» означает сжатие).</li>
+            <li><b>1. Метод вырезания узлов:</b> мысленно вырезают каждый узел (начиная с узла, где сходятся не более 2 стержней с неизвестными усилиями) и составляют 2 уравнения равновесия плоской системы сходящихся сил: <b>∑ F_ix = 0, ∑ F_iy = 0</b>.</li>
+            <li><b>2. Метод сечений (метод Риттера):</b> проводят сечение, разрезающее ферму на две части так, чтобы оно пересекало <b>не более трёх</b> стержней с неизвестными усилиями (не пересекающихся в одной точке). Рассматривают равновесие одной из отсечённых частей (3 уравнения) и берут центр моментов (<i>точку Риттера</i>) на пересечении двух неизвестных стержней, чтобы сразу найти усилие в третьем.</li>
+          </ul>`
+        },
+        {
+          id: "S30", section: "statics", num: 30,
+          title: "Устойчивость равновесия (понятие, устойчивое, неустойчивое и безразличное равновесие)",
+          formula: "Устойчивое: h_C = min (Π = min);   Неустойчивое: h_C = max (Π = max);   Безразличное: h_C = const",
+          essence: "Равновесие устойчиво, если при малом отклонении тела возникают восстанавливающие силы, возвращающие его в исходное положение (минимум потенциальной энергии).",
+          details: `<ul>
+            <li><b>Устойчивое равновесие:</b> при малом отклонении тела от положения равновесия возникают силы (моменты), стремящиеся <b>вернуть</b> тело обратно. Центр тяжести находится в <b>наинизшем</b> возможном положении (потенциальная энергия Π минимальна: dΠ = 0, d²Π > 0). Пример: шарик на дне вогнутой чаши, подвешенный ниже точки опоры маятник.</li>
+            <li><b>Неустойчивое равновесие:</b> при сколь угодно малом отклонении возникают силы, ещё больше <b>удаляющие</b> тело от положения равновесия. Центр тяжести занимает <b>наивысшее</b> положение (Π максимальна: dΠ = 0, d²Π < 0). Пример: шарик на вершине выпуклой сферы.</li>
+            <li><b>Безразличное равновесие:</b> при отклонении тело остаётся в равновесии в новом положении; восстанавливающие или опрокидывающие силы не возникают (h_C = const, Π = const). Пример: однородный шар на горизонтальной плоскости.</li>
+          </ul>`
+        },
+
+        /* ==================== КИНЕМАТИКА (1–30) ==================== */
+        {
+          id: "K1", section: "kinematics", num: 1,
+          title: "Предмет кинематики. Пространство и время в классической механике. Система отсчёта",
+          formula: "Система отсчёта = Тело отсчёта + Система координат (Oxyz) + Часы (t)",
+          essence: "Кинематика изучает геометрические свойства движения материальных тел во времени без учёта их масс и действующих сил.",
+          details: `<ul>
+            <li><b>Предмет кинематики:</b> исследование движения точек и твёрдых тел с чисто геометрической точки зрения (траектории, законы движения, скорости, ускорения).</li>
+            <li><b>Пространство и время в классической (ньютоновской) механике:</b>
+              • <i>Пространство</i> считается трёхмерным, евклидовым, однородным и изотропным; его свойства не зависят от движущихся тел.
+              • <i>Время (t)</i> считается абсолютным, универсальным, однородным и текущим одинаково во всех системах отсчёта (dt = dt').</li>
+            <li><b>Система отсчёта (СО):</b> совокупность тела отсчёта, связанной с ним системы координат (декартовой, цилиндрической, сферической) и прибора для измерения времени (часов). Всякое механическое движение относительно.</li>
+          </ul>`
+        },
+        {
+          id: "K2", section: "kinematics", num: 2,
+          title: "Векторный способ задания движения точки. Радиус-вектор, траектория, скорость и ускорение точки",
+          formula: "r⃗ = r⃗(t);     v⃗ = dr⃗ / dt = r⃗̇;     a⃗ = dv⃗ / dt = d²r⃗ / dt² = r⃗̈",
+          essence: "При векторном способе положение точки M задаётся радиус-вектором r⃗(t) из неподвижного центра O; скорость и ускорение — первая и вторая производные r⃗(t).",
+          details: `<ul>
+            <li><b>Закон движения:</b> <b>r⃗ = r⃗(t)</b>, где r⃗ = OM⃗ — радиус-вектор движущейся точки M относительно неподвижного полюса O.</li>
+            <li><b>Траектория точки:</b> непрерывная линия, которую описывает в пространстве движущаяся точка M (геометрическое место концов вектора r⃗(t) — годограф радиус-вектора).</li>
+            <li><b>Вектор скорости:</b> первая производная радиус-вектора по времени: <b>v⃗ = lim(Δt→0) (Δr⃗ / Δt) = dr⃗ / dt</b>. Направлен по касательной к траектории в сторону движения.</li>
+            <li><b>Вектор ускорения:</b> первая производная вектора скорости (или вторая производная радиус-вектора) по времени: <b>a⃗ = dv⃗ / dt = d²r⃗ / dt²</b>. Направлен по касательной к годографу скорости в сторону вогнутости траектории.</li>
+          </ul>`
+        },
+        {
+          id: "K3", section: "kinematics", num: 3,
+          title: "Координатный способ задания движения точки. Уравнения движения, уравнение траектории, проекции скорости и ускорения на декартовы оси",
+          formula: "x(t), y(t), z(t);   v_x = ẋ, v_y = ẏ, v_z = ż;   a_x = ẍ, a_y = ÿ, a_z = z̈",
+          essence: "Движение точки задаётся зависимостями её трёх декартовых координат от времени t; исключая t, получают уравнение траектории.",
+          details: `<ul>
+            <li><b>Уравнения движения в декартовых координатах:</b> <b>x = f₁(t),   y = f₂(t),   z = f₃(t)</b>.</li>
+            <li><b>Уравнение траектории:</b> получается путём исключения параметра времени t из уравнений движения (в пространстве траектория задаётся как пересечение двух поверхностей F₁(x,y,z)=0 и F₂(x,y,z)=0).</li>
+            <li><b>Проекции и модуль скорости:</b>
+              <b>v_x = dx/dt = ẋ,   v_y = dy/dt = ẏ,   v_z = dz/dt = ż</b>;
+              модуль: <b>v = √(v_x² + v_y² + v_z²)</b>.</li>
+            <li><b>Проекции и модуль ускорения:</b>
+              <b>a_x = dv_x/dt = ẍ,   a_y = dv_y/dt = ÿ,   a_z = dv_z/dt = z̈</b>;
+              модуль: <b>a = √(a_x² + a_y² + a_z²)</b>.</li>
+          </ul>`
+        },
+        {
+          id: "K4", section: "kinematics", num: 4,
+          title: "Естественный способ задания движения точки. Естественный трёхгранник (касательная, главная нормаль, бинормаль). Дуговая координата",
+          formula: "Траектория + начало O + закон s = s(t);     Орты Френе: τ⃗,  n⃗,  b⃗ = τ⃗ × n⃗",
+          essence: "Естественный способ применяется при заранее известной траектории: положение точки определяется дуговой координатой s(t), а векторы проецируются на трёхгранник Френе.",
+          details: `<ul>
+            <li><b>Три элемента естественного способа:</b>
+              1) известная траектория движения точки;
+              2) выбранное на траектории начало отсчёта O и положительное направление;
+              3) закон движения по траектории <b>s = s(t)</b>, где s — <i>дуговая координата</i> (алгебраическая длина дуги OM).</li>
+            <li><b>Естественный трёхгранник Френе (орты τ⃗, n⃗, b⃗ в точке M):</b>
+              • <b>Касательная (τ⃗):</b> направлена по касательной к траектории в сторону возрастания дуговой координаты s.
+              • <b>Главная нормаль (n⃗):</b> лежит в соприкасающейся плоскости перпендикулярно τ⃗ и всегда направлена в сторону <b>вогнутости траектории</b> (к центру кривизны).
+              • <b>Бинормаль (b⃗):</b> перпендикулярна соприкасающейся плоскости так, что тройка (τ⃗, n⃗, b⃗) правая: <b>b⃗ = τ⃗ × n⃗</b>.</li>
+          </ul>`
+        },
+        {
+          id: "K5", section: "kinematics", num: 5,
+          title: "Скорость точки при естественном способе задания движения (алгебраическая и векторная)",
+          formula: "v_τ = ds / dt = ṡ   (алгебраическая);     v⃗ = v_τ · τ⃗ = (ds/dt) · τ⃗   (векторная);     v = |ṡ|",
+          essence: "Вектор скорости направлен вдоль касательной оси τ⃗; его проекция на касательную равна производной дуговой координаты по времени.",
+          details: `<ul>
+            <li><b>Алгебраическая скорость (v_τ):</b> проекция вектора скорости на касательную ось τ:
+              <b>v_τ = ds / dt = ṡ</b>.
+              Если v_τ > 0, точка движется в положительном направлении отсчёта дуги s; если v_τ < 0 — в противоположном направлении.</li>
+            <li><b>Векторная скорость:</b> так как проекции скорости на главную нормаль и бинормаль равны нулю (v_n = 0, v_b = 0), вектор скорости полностью определяется касательной составляющей:
+              <b>v⃗ = v_τ · τ⃗ = ṡ · τ⃗</b>.</li>
+            <li><b>Модуль скорости:</b> v = |v_τ| = |ds/dt|.</li>
+          </ul>`
+        },
+        {
+          id: "K6", section: "kinematics", num: 6,
+          title: "Касательное и нормальное ускорения точки при естественном способе задания движения. Полное ускорение",
+          formula: "a_τ = dv_τ/dt = s̈;   a_n = v² / ρ ≥ 0;   a_b = 0;   a⃗ = a⃗_τ + a⃗_n;   a = √(a_τ² + a_n²)",
+          essence: "Полное ускорение раскладывается на касательное a_τ (изменение модуля скорости) и нормальное a_n (изменение направления скорости).",
+          details: `<ul>
+            <li><b>Касательное (тангенциальное) ускорение (a_τ):</b>
+              <b>a_τ = dv_τ/dt = d²s/dt² = s̈</b>;   a⃗_τ = a_τ · τ⃗.
+              Характеризует быстроту изменения <i>модуля</i> скорости. Сонаправлено с v⃗ при ускоренном движении и противоположно v⃗ при замедленном.</li>
+            <li><b>Нормальное (центростремительное) ускорение (a_n):</b>
+              <b>a_n = v² / ρ</b> (где ρ — радиус кривизны траектории);   a⃗_n = (v²/ρ) · n⃗.
+              Характеризует быстроту изменения <i>направления</i> скорости. Всегда <b>a_n ≥ 0</b> и направлено к центру кривизны (в сторону вогнутости).</li>
+            <li><b>Полное ускорение:</b> так как a_b = 0, вектор a⃗ лежит в соприкасающейся плоскости:
+              <b>a⃗ = a⃗_τ + a⃗_n</b>,   модуль: <b>a = √(a_τ² + a_n²) = √(s̈² + (v²/ρ)²)</b>.</li>
+          </ul>`
+        },
+        {
+          id: "K7", section: "kinematics", num: 7,
+          title: "Частные случаи движения точки (равномерное, равнопеременное, прямолинейное, криволинейное с постоянным модулем скорости)",
+          formula: "Равноперем.: v = v₀ + a_τ·t,   s = s₀ + v₀·t + ½ a_τ·t²,   v² − v₀² = 2·a_τ·(s − s₀)",
+          essence: "Частные виды движения точки определяются обращением в нуль или постоянством касательного a_τ и нормального a_n ускорений.",
+          details: `<ul>
+            <li><b>1. Прямолинейное движение (ρ → ∞ ⇒ a_n = 0):</b> ускорение направлено вдоль прямой траектории (a = |a_τ|).
+              • <i>Равномерное (v = const, a_τ = 0):</i> a = 0, закон движения <b>s = s₀ + v·t</b>.
+              • <i>Равнопеременное (a_τ = const):</i> <b>v = v₀ + a_τ·t</b>;   <b>s = s₀ + v₀·t + ½ a_τ·t²</b>;   <b>v² − v₀² = 2·a_τ·(s − s₀)</b>.</li>
+            <li><b>2. Криволинейное движение с постоянным модулем скорости (v = const ⇒ a_τ = 0):</b>
+              Движение равномерное по дуге (s = s₀ + v·t), но ускоренное за счёт искривления траектории: полное ускорение равно нормальному <b>a = a_n = v² / ρ</b> и в каждый момент времени перпендикулярно вектору скорости (a⃗ ⊥ v⃗).</li>
+          </ul>`
+        },
+        {
+          id: "K8", section: "kinematics", num: 8,
+          title: "Поступательное движение твёрдого тела. Теорема о траекториях, скоростях и ускорениях точек поступательно движущегося тела",
+          formula: "AB⃗ = const   ⇒   v⃗_A = v⃗_B = ... = v⃗,     a⃗_A = a⃗_B = ... = a⃗",
+          essence: "При поступательном движении любая прямая в теле остаётся параллельной своему начальному положению; скорости и ускорения всех точек в данный момент одинаковы.",
+          details: `<ul>
+            <li><b>Определение:</b> движение твёрдого тела, при котором любая прямая, проведённая в теле, остаётся параллельной своему начальному положению (вектор AB⃗ = const по длине и направлению).</li>
+            <li><b>Доказательство теоремы:</b> положение любой точки B выражается через точку A как r⃗_B = r⃗_A + AB⃗. Дифференцируя по времени и учитывая d(AB⃗)/dt = 0, получаем:
+              <b>v⃗_B = v⃗_A</b>   и   <b>a⃗_B = a⃗_A</b>.</li>
+            <li><b>Формулировка теоремы:</b> при поступательном движении твёрдого тела все его точки описывают <b>геометрически одинаковые (совмещаемые параллельным переносом) траектории</b> и в каждый момент времени имеют <b>одинаковые по модулю и направлению скорости и ускорения</b>.</li>
+            <li><i>Пример:</i> движение кабины колеса обозрения или спарника паровоза (траектории — окружности, но движение тела поступательное).</li>
+          </ul>`
+        },
+        {
+          id: "K9", section: "kinematics", num: 9,
+          title: "Вращательное движение твёрдого тела вокруг неподвижной оси. Угол поворота, угловая скорость и угловое ускорение (векторные и алгебраические)",
+          formula: "φ = φ(t);   ω = dφ/dt = φ̇ = πn / 30;   ε = dω/dt = φ̈;   ω⃗, ε⃗ по оси по правилу правого винта",
+          essence: "Вращение вокруг неподвижной оси z задаётся углом поворота φ(t); ω и ε — первая и вторая производные угла φ по времени.",
+          details: `<ul>
+            <li><b>Закон вращения:</b> <b>φ = φ(t)</b> [рад].</li>
+            <li><b>Алгебраические характеристики:</b>
+              • <i>Угловая скорость:</i> <b>ω = dφ/dt = φ̇</b> [рад/с]. Через частоту вращения n [об/мин]: <b>ω = πn / 30</b>.
+              • <i>Угловое ускорение:</i> <b>ε = dω/dt = d²φ/dt² = φ̈</b> [рад/с²].</li>
+            <li><b>Векторные характеристики (ω⃗ и ε⃗):</b> направлены вдоль оси вращения z по правилу правого винта (с конца вектора ω⃗ вращение видно против часовой стрелки).
+              • При <i>ускоренном</i> вращении (ω·ε > 0) векторы <b>ω⃗ и ε⃗ сонаправлены</b>.
+              • При <i>замедленном</i> вращении (ω·ε < 0) векторы <b>ω⃗ и ε⃗ противоположны</b>.</li>
+            <li><b>Равнопеременное вращение (ε = const):</b> ω = ω₀ + ε·t,   φ = φ₀ + ω₀·t + ½ ε·t²,   ω² − ω₀² = 2·ε·(φ − φ₀).</li>
+          </ul>`
+        },
+        {
+          id: "K10", section: "kinematics", num: 10,
+          title: "Скорости и ускорения точек вращающегося твёрдого тела (линейная скорость, касательное, нормальное и полное ускорения). Формулы Эйлера",
+          formula: "v = ω·R (v⃗ = ω⃗ × r⃗);   a_τ = |ε|·R (a⃗_τ = ε⃗ × r⃗);   a_n = ω²·R (a⃗_n = ω⃗ × v⃗);   a = R·√(ε² + ω⁴)",
+          essence: "Точка на расстоянии R от оси вращения движется по окружности: скорость v = ωR, касательное ускорение a_τ = |ε|R, нормальное a_n = ω²R.",
+          details: `<ul>
+            <li><b>Линейная скорость точки (формула Эйлера):</b>
+              • Модуль: <b>v = |ω| · R</b> (направлена по касательной к окружности в сторону вращения).
+              • Векторная форма (формула Эйлера): <b>v⃗ = ω⃗ × r⃗</b>, где r⃗ — радиус-вектор из любой точки O на оси вращения в точку M.</li>
+            <li><b>Ускорения точки (дифференцирование формулы Эйлера a⃗ = dv⃗/dt = ε⃗ × r⃗ + ω⃗ × v⃗):</b>
+              • <i>Касательное (вращательное):</i> <b>a⃗_τ = ε⃗ × r⃗</b>, модуль <b>a_τ = |ε| · R</b> (по касательной).
+              • <i>Нормальное (осестремительное):</i> <b>a⃗_n = ω⃗ × (ω⃗ × r⃗) = ω⃗ × v⃗</b>, модуль <b>a_n = ω² · R = v² / R</b> (строго к оси вращения).
+              • <i>Полное ускорение:</i> <b>a = R · √(ε² + ω⁴)</b>, угол отклонения от радиуса <b>tg μ = a_τ / a_n = |ε| / ω²</b> одинаков для всех точек тела.</li>
+          </ul>`
+        },
+        {
+          id: "K11", section: "kinematics", num: 11,
+          title: "Плоскопараллельное (плоское) движение твёрдого тела. Разложение на поступательное и вращательное движения. Уравнения движения плоской фигуры",
+          formula: "x_A = f₁(t),   y_A = f₂(t),   φ = f₃(t)     (3 степени свободы)",
+          essence: "Плоское движение твёрдого тела складывается из поступательного движения вместе с произвольно выбранным полюсом A и вращательного движения вокруг этого полюса.",
+          details: `<ul>
+            <li><b>Определение:</b> движение АТТ, при котором все его точки перемещаются в плоскостях, параллельных некоторой неподвижной плоскости Oxy. Изучение сводится к движению плоского сечения тела (плоской фигуры) в плоскости Oxy.</li>
+            <li><b>Уравнения плоского движения:</b> выберем в фигуре точку A (<b>полюс</b>) и проведём в фигуре луч Ax'. Положение фигуры задаётся координатами полюса и углом поворота φ:
+              <b>x_A = f₁(t),   y_A = f₂(t),   φ = f₃(t)</b>.</li>
+            <li><b>Теорема о разложении:</b> любое перемещение плоской фигуры в её плоскости представляется как сумма двух движений:
+              1) <b>поступательного</b> вместе с полюсом A;
+              2) <b>вращательного</b> вокруг полюса A с угловой скоростью ω = φ̇ и угловым ускорением ε = φ̈ (при смене полюса A на B значения ω и ε не меняются).</li>
+          </ul>`
+        },
+        {
+          id: "K12", section: "kinematics", num: 12,
+          title: "Определение скоростей точек плоской фигуры с помощью полюса (теорема о сложении скоростей)",
+          formula: "v⃗_B = v⃗_A + v⃗_BA,     где v_BA = ω · AB,     v⃗_BA ⊥ AB",
+          essence: "Скорость любой точки B плоской фигуры равна векторной сумме скорости полюса A и вращательной скорости точки B вокруг полюса A.",
+          details: `<ul>
+            <li><b>Вывод формулы:</b> радиус-вектор точки B равен r⃗_B = r⃗_A + AB⃗. Дифференцируя по времени t, получаем теорему о скоростях точек плоской фигуры:
+              <b>v⃗_B = v⃗_A + v⃗_BA</b>.</li>
+            <li><b>Параметры вращательной скорости v⃗_BA:</b>
+              • <i>Модуль:</i> <b>v_BA = ω · AB</b> (как при вращении вокруг неподвижного центра A).
+              • <i>Направление:</i> <b>v⃗_BA ⊥ AB</b> в сторону угловой скорости ω.</li>
+            <li><b>Применение:</b> если известны скорость полюса v⃗_A и угловая скорость ω фигуры, то скорость v⃗_B находится геометрическим сложением (по правилу параллелограмма) или проецированием на координатные оси.</li>
+          </ul>`
+        },
+        {
+          id: "K13", section: "kinematics", num: 13,
+          title: "Теорема о проекциях скоростей двух точек плоской фигуры на прямую, их соединяющую",
+          formula: "пр_AB v⃗_A = пр_AB v⃗_B     ⇔     v_A · cos α = v_B · cos β",
+          essence: "Проекции векторов скоростей любых двух точек плоской фигуры (и любого твёрдого тела) на прямую, соединяющую эти точки, равны между собой.",
+          details: `<ul>
+            <li><b>Формулировка:</b> для любых двух точек A и B твёрдого тела справедливо равенство:
+              <b>пр_AB v⃗_A = пр_AB v⃗_B</b>   или   <b>v_A · cos α = v_B · cos β</b>,
+              где α и β — углы между векторами v⃗_A, v⃗_B и направлением прямой AB.</li>
+            <li><b>Доказательство:</b> спроецируем векторное равенство v⃗_B = v⃗_A + v⃗_BA на ось AB. Так как вращательная скорость v⃗_BA ⊥ AB, её проекция пр_AB v⃗_BA = 0, откуда пр_AB v⃗_B = пр_AB v⃗_A. (Физический смысл: так как тело абсолютно твёрдое, расстояние AB неизменно, и точки не могут сближаться или удаляться вдоль прямой AB).</li>
+            <li><b>Применение:</b> позволяет быстро вычислить скорость ползуна или шарнира по известной скорости другого конца шатуна без построения МЦС.</li>
+          </ul>`
+        },
+        {
+          id: "K14", section: "kinematics", num: 14,
+          title: "Мгновенный центр скоростей (МЦС). Определение скоростей точек плоской фигуры с помощью МЦС. Частные случаи положения МЦС",
+          formula: "v_P = 0;   P = (⊥ v⃗_A) ∩ (⊥ v⃗_B);   v_A / PA = v_B / PB = v_M / PM = ω;   v⃗_M ⊥ PM",
+          essence: "МЦС (точка P) — точка плоской фигуры, скорость которой в данный момент равна нулю. Скорости всех точек распределены как при чистом вращении вокруг P.",
+          details: `<ul>
+            <li><b>Определение:</b> точка P в плоскости движения, скорость которой в данный момент времени v_P = 0. Скорость любой точки M равна <b>v_M = ω · PM</b> и направлена перпендикулярно PM в сторону поворота фигуры вокруг P; при этом <b>v_A / PA = v_B / PB = ω</b>.</li>
+            <li><b>Частные случаи нахождения МЦС:</b>
+              1) <i>Скорости v⃗_A и v⃗_B не параллельны:</i> точка P лежит на пересечении перпендикуляров к векторам v⃗_A и v⃗_B в точках A и B.
+              2) <i>Скорости v⃗_A ∥ v⃗_B и перпендикулярны отрезку AB:</i> P лежит на пересечении прямой AB с прямой, соединяющей концы векторов v⃗_A и v⃗_B (подобие треугольников).
+              3) <i>Скорости v⃗_A ∥ v⃗_B, но не перпендикулярны AB:</i> перпендикуляры параллельны ⇒ P в бесконечности (P → ∞), фигура совершает <b>мгновенно-поступательное движение</b> (ω = 0, v⃗_A = v⃗_B).
+              4) <i>Качение колеса без скольжения по неподвижной поверхности:</i> МЦС находится в <b>точке контакта P</b>.</li>
+          </ul>`,
+          schema: "   A ──► v⃗_A       PA ⊥ v⃗_A\n   │               PB ⊥ v⃗_B\n   P (МЦС, v_P=0)  ω = v_A / PA\n  ╱\n B ──► v⃗_B"
+        },
+        {
+          id: "K15", section: "kinematics", num: 15,
+          title: "Определение ускорений точек плоской фигуры (метод полюса: поступательное, вращательное касательное и нормальное ускорения)",
+          formula: "a⃗_B = a⃗_A + a⃗_BA^n + a⃗_BA^τ,   где a_BA^n = ω² · AB (от B к A),   a_BA^τ = |ε| · AB (⊥ AB)",
+          essence: "Ускорение любой точки B плоской фигуры складывается из ускорения полюса A и двух составляющих вращательного ускорения вокруг полюса A.",
+          details: `<ul>
+            <li><b>Векторная теорема об ускорениях:</b> дифференцируя уравнение v⃗_B = v⃗_A + v⃗_BA по времени, получаем:
+              <b>a⃗_B = a⃗_A + a⃗_BA = a⃗_A + a⃗_BA^n + a⃗_BA^τ</b>.</li>
+            <li><b>Три составляющие ускорения точки B:</b>
+              1) <b>a⃗_A</b> — поступательное ускорение (ускорение выбранного полюса A);
+              2) <b>a⃗_BA^n</b> — нормальное (осестремительное) вращательное ускорение: модуль <b>a_BA^n = ω² · AB</b>, направлено строго <b>от B к полюсу A</b>;
+              3) <b>a⃗_BA^τ</b> — касательное вращательное ускорение: модуль <b>a_BA^τ = |ε| · AB</b>, направлено <b>перпендикулярно AB</b> в сторону углового ускорения ε.</li>
+            <li><i>Важно:</i> в отличие от скорости, ускорение МЦС <b>не равно нулю</b> (a⃗_P ≠ 0), поэтому МЦС нельзя использовать как центр нулевого ускорения.</li>
+          </ul>`
+        },
+        {
+          id: "K16", section: "kinematics", num: 16,
+          title: "Мгновенный центр ускорений (МЦУ). Определение ускорений точек плоской фигуры с помощью МЦУ",
+          formula: "a_Q = 0;   угол(a⃗_A, AQ) = μ = arctg(|ε| / ω²) в сторону ε;   AQ = a_A / √(ε² + ω⁴);   a_M = QM · √(ε² + ω⁴)",
+          essence: "МЦУ (точка Q) — единственная точка плоской фигуры, полное ускорение которой в данный момент равно нулю. Ускорения всех точек распределены как при вращении вокруг Q.",
+          details: `<ul>
+            <li><b>Определение:</b> при ω² + ε² ≠ 0 в плоскости движения существует единственная точка Q (МЦУ), ускорение которой <b>a_Q = 0</b>.</li>
+            <li><b>Построение МЦУ по ускорению полюса a⃗_A:</b>
+              1) Вычислить угол <b>μ = arctg(|ε| / ω²)</b>.
+              2) Отложить от вектора a⃗_A в точке A луч под углом μ <b>в сторону углового ускорения ε</b>.
+              3) Отложить на этом луче отрезок <b>AQ = a_A / √(ε² + ω⁴)</b>. Конец отрезка — точка Q (МЦУ).</li>
+            <li><b>Определение ускорения любой точки M:</b>
+              • Модуль: <b>a_M = QM · √(ε² + ω⁴)</b> (пропорционален расстоянию QM до МЦУ).
+              • Направление: вектор a⃗_M направлен от точки M под углом μ к отрезку MQ (отклонён от направления на Q в сторону ε).</li>
+          </ul>`
+        },
+        {
+          id: "K17", section: "kinematics", num: 17,
+          title: "Сферическое движение твёрдого тела (движение тела с одной неподвижной точкой). Углы Эйлера. Мгновенная ось вращения",
+          formula: "Углы Эйлера: ψ(t) — прецессия,  θ(t) — нутация,  φ(t) — собственное вращение;   МОВ: v⃗ = 0",
+          essence: "При движении тела с одной неподвижной точкой O оно имеет 3 степени свободы (углы Эйлера ψ, θ, φ); любое элементарное перемещение есть вращение вокруг мгновенной оси (МОВ).",
+          details: `<ul>
+            <li><b>Определение:</b> движение АТТ, при котором одна его точка O остаётся неподвижной; все остальные точки движутся по сферам с центром в O.</li>
+            <li><b>Углы Эйлера (3 независимых уравнения движения):</b> пусть Oxyz — неподвижные оси, Ox₁y₁z₁ — подвижные оси, жёстко связанные с телом; ON — <i>линия узлов</i> (линия пересечения плоскостей Oxy и Ox₁y₁):
+              1) <b>ψ = ψ(t)</b> — <i>угол прецессии</i> (угол между неподвижной осью Ox и линией узлов ON);
+              2) <b>θ = θ(t)</b> — <i>угол нутации</i> (угол между неподвижной осью Oz и подвижной осью Oz₁);
+              3) <b>φ = φ(t)</b> — <i>угол собственного вращения</i> (угол между линией узлов ON и подвижной осью Ox₁).</li>
+            <li><b>Теорема Эйлера-Даламбера и МОВ:</b> всякое конечное перемещение тела вокруг неподвижной точки O эквивалентно одному повороту вокруг некоторой оси через O. В каждый момент времени существует <b>мгновенная ось вращения (МОВ)</b>, проходящая через O, скорости всех точек которой в данный момент равны нулю (на ней лежит вектор мгновенной угловой скорости ω⃗).</li>
+          </ul>`
+        },
+        {
+          id: "K18", section: "kinematics", num: 18,
+          title: "Скорости и ускорения точек тела при сферическом движении (формула Эйлера и формула Ривальса)",
+          formula: "Формула Эйлера: v⃗ = ω⃗ × r⃗;\nФормула Ривальса: a⃗ = ε⃗ × r⃗ + ω⃗ × (ω⃗ × r⃗) = a⃗_вр + a⃗_ос",
+          essence: "При сферическом движении вектор ω⃗ меняет не только модуль, но и направление (ε⃗ = dω⃗/dt не совпадает по направлению с ω⃗), поэтому ускорение складывается по формуле Ривальса.",
+          details: `<ul>
+            <li><b>Формула Эйлера для скорости:</b> в каждый момент времени распределение скоростей такое же, как при вращении вокруг МОВ с угловой скоростью ω⃗:
+              <b>v⃗ = ω⃗ × r⃗</b>,   модуль <b>v = ω · h</b> (где r⃗ — радиус-вектор из неподвижной точки O в точку M, h — расстояние от M до МОВ).</li>
+            <li><b>Вектор углового ускорения:</b> <b>ε⃗ = dω⃗ / dt</b> (направлен по касательной к годографу вектора ω⃗ и в общем случае <i>не коллинеарен</i> ω⃗).</li>
+            <li><b>Формула Ривальса для ускорения:</b> дифференцируя v⃗ = ω⃗ × r⃗ по времени, получаем:
+              <b>a⃗ = dv⃗/dt = (dω⃗/dt) × r⃗ + ω⃗ × (dr⃗/dt) = ε⃗ × r⃗ + ω⃗ × (ω⃗ × r⃗)</b>,
+              где <b>a⃗_вр = ε⃗ × r⃗</b> — вращательное ускорение, а <b>a⃗_ос = ω⃗ × v⃗</b> — осестремительное ускорение (направленное по перпендикуляру из M к МОВ).</li>
+          </ul>`
+        },
+        {
+          id: "K19", section: "kinematics", num: 19,
+          title: "Общий случай движения свободного твёрдого тела. Разложение на поступательное и сферическое движения",
+          formula: "6 степеней свободы: x_O(t), y_O(t), z_O(t), ψ(t), θ(t), φ(t);\nv⃗_M = v⃗_O + ω⃗ × r⃗_OM;   a⃗_M = a⃗_O + ε⃗ × r⃗_OM + ω⃗ × (ω⃗ × r⃗_OM)",
+          essence: "Произвольное движение свободного АТТ в пространстве (6 степеней свободы) раскладывается на поступательное движение вместе с полюсом O и сферическое движение вокруг этого полюса.",
+          details: `<ul>
+            <li><b>Уравнения движения (6 степеней свободы):</b> положение тела задаётся тремя координатами произвольно выбранного полюса O (<b>x_O(t), y_O(t), z_O(t)</b>) и тремя углами Эйлера (<b>ψ(t), θ(t), φ(t)</b>), определяющими ориентацию тела относительно осей, движущихся поступательно с полюсом O.</li>
+            <li><b>Теорема о разложении:</b> всякое движение свободного твёрдого тела можно представить как сумму:
+              1) <b>поступательного</b> движения вместе с полюсом O;
+              2) <b>сферического</b> движения (вращения) вокруг этого полюса O.</li>
+            <li><b>Скорость и ускорение любой точки M тела:</b>
+              • <b>v⃗_M = v⃗_O + ω⃗ × r⃗_OM</b>;
+              • <b>a⃗_M = a⃗_O + ε⃗ × r⃗_OM + ω⃗ × (ω⃗ × r⃗_OM)</b>.
+              При смене полюса O векторы ω⃗ и ε⃗ остаются инвариантными.</li>
+          </ul>`
+        },
+        {
+          id: "K20", section: "kinematics", num: 20,
+          title: "Сложное движение точки. Абсолютное, относительное и переносное движения",
+          formula: "r⃗_a = r⃗_O₁ + r⃗_r     (Абсолютная СО Oxyz;   Подвижная СО O₁x₁y₁z₁)",
+          essence: "Движение точки сложное, если она движется относительно подвижной системы отсчёта, которая сама перемещается относительно неподвижной.",
+          details: `<ul>
+            <li><b>Абсолютное движение (v⃗_a, a⃗_a):</b> движение точки M по отношению к основной (условно неподвижной) системе отсчёта Oxyz.</li>
+            <li><b>Относительное движение (v⃗_r, a⃗_r):</b> движение точки M по отношению к <i>подвижной</i> системе отсчёта O₁x₁y₁z₁ (вычисляется так, как если бы подвижная система координат была остановлена).</li>
+            <li><b>Переносное движение (v⃗_e, a⃗_e):</b> движение самой <i>подвижной</i> системы отсчёта O₁x₁y₁z₁ относительно неподвижной. <i>Переносной скоростью v⃗_e</i> и <i>переносным ускорением a⃗_e</i> точки M называют скорость и ускорение той неизменно связанной с подвижной системой точки пространства, с которой в данный момент совпадает движущаяся точка M.</li>
+          </ul>`
+        },
+        {
+          id: "K21", section: "kinematics", num: 21,
+          title: "Теорема о сложении скоростей при сложном движении точки",
+          formula: "v⃗_a = v⃗_e + v⃗_r;     v_a = √(v_e² + v_r² + 2 · v_e · v_r · cos α)",
+          essence: "В любой момент времени абсолютная скорость точки равна геометрической сумме её переносной и относительной скоростей.",
+          details: `<ul>
+            <li><b>Формулировка теоремы:</b> при сложном движении точки её абсолютная скорость равна векторной сумме переносной и относительной скоростей:
+              <b>v⃗_a = v⃗_e + v⃗_r</b>.</li>
+            <li><b>Доказательство:</b> дифференцируя равенство r⃗_a = r⃗_O₁ + x₁i⃗₁ + y₁j⃗₁ + z₁k⃗₁ по времени (учитывая производные подвижных ортов di⃗₁/dt = ω⃗_e × i⃗₁), получаем:
+              dr⃗_a/dt = [v⃗_O₁ + ω⃗_e × r⃗_r] + [ẋ₁i⃗₁ + ẏ₁j⃗₁ + ż₁k⃗₁] = v⃗_e + v⃗_r.</li>
+            <li><b>Вычисление модуля:</b> по правилу параллелограмма (теореме косинусов), где α — угол между векторами v⃗_e и v⃗_r:
+              <b>v_a = √(v_e² + v_r² + 2·v_e·v_r·cos α)</b>.</li>
+          </ul>`
+        },
+        {
+          id: "K22", section: "kinematics", num: 22,
+          title: "Теорема Кориолиса о сложении ускорений при сложном движении точки",
+          formula: "a⃗_a = a⃗_e + a⃗_r + a⃗_k,     где a⃗_k = 2 · (ω⃗_e × v⃗_r)",
+          essence: "Абсолютное ускорение точки в общем случае равно векторной сумме трёх ускорений: переносного, относительного и кориолисова.",
+          details: `<ul>
+            <li><b>Формулировка теоремы Кориолиса:</b> в любой момент времени абсолютное ускорение точки при сложном движении равно геометрической сумме переносного ускорения a⃗_e, относительного ускорения a⃗_r и добавочного (кориолисова) ускорения a⃗_k:
+              <b>a⃗_a = a⃗_e + a⃗_r + a⃗_k</b>.</li>
+            <li><b>Физический смысл добавочного члена a⃗_k:</b> он складывается из двух равных частей (каждая равна ω⃗_e × v⃗_r):
+              1) поворот вектора относительной скорости v⃗_r в пространстве за счёт переносного вращения ω⃗_e;
+              2) изменение переносной скорости v⃗_e при смещении точки M в подвижной системе со скоростью v⃗_r.</li>
+            <li><b>При поступательном переносном движении (ω_e = 0):</b> a⃗_k = 0 и справедлива простая формула <b>a⃗_a = a⃗_e + a⃗_r</b>.</li>
+          </ul>`
+        },
+        {
+          id: "K23", section: "kinematics", num: 23,
+          title: "Ускорение Кориолиса: модуль, направление (правило Жуковского) и случаи обращения в нуль",
+          formula: "a_k = 2 · ω_e · v_r · sin(ω⃗_e, v⃗_r);     a_k = 0  ⇔  ω_e = 0  или  v_r = 0  или  ω⃗_e ∥ v⃗_r",
+          essence: "Модуль ускорения Кориолиса равен 2·ω_e·v_r·sin α; направление определяется по правилу Жуковского поворотом проекции v⃗_r на 90° в сторону вращения ω⃗_e.",
+          details: `<ul>
+            <li><b>Формула и модуль:</b> <b>a⃗_k = 2·(ω⃗_e × v⃗_r)</b>, модуль: <b>a_k = 2 · ω_e · v_r · sin α</b>, где α — угол между вектором угловой скорости переносного вращения ω⃗_e и вектором относительной скорости v⃗_r.</li>
+            <li><b>Правило Жуковского (определение направления a⃗_k):</b>
+              1) Спроектировать вектор относительной скорости v⃗_r на плоскость, перпендикулярную оси переносного вращения ω⃗_e.
+              2) Повернуть эту проекцию в указанной плоскости на <b>90° в сторону переносного вращения ω⃗_e</b>. Полученное направление и есть направление вектора a⃗_k.</li>
+            <li><b>Три случая обращения в нуль (a_k = 0):</b>
+              1) <b>ω_e = 0</b> — переносное движение поступательное (или мгновенно-поступательное);
+              2) <b>v_r = 0</b> — относительная скорость точки в данный момент равна нулю;
+              3) <b>α = 0° или 180° (ω⃗_e ∥ v⃗_r)</b> — относительная скорость параллельна оси переносного вращения.</li>
+          </ul>`
+        },
+        {
+          id: "K24", section: "kinematics", num: 24,
+          title: "Сложное движение твёрдого тела. Сложение поступательных движений",
+          formula: "v⃗_a = v⃗_e + v⃗_r = v⃗₁ + v⃗₂;     a⃗_a = a⃗_e + a⃗_r = a⃗₁ + a⃗₂     (итог — поступательное движение)",
+          essence: "Если твёрдое тело одновременно участвует в двух поступательных движениях, его результирующее движение также является поступательным.",
+          details: `<ul>
+            <li><b>Постановка задачи:</b> тело совершает относительное поступательное движение (v⃗_r, a⃗_r) относительно подвижной системы отсчёта, которая сама движется поступательно (v⃗_e, a⃗_e) относительно неподвижной системы.</li>
+            <li><b>Доказательство:</b> так как оба движения поступательные, для любой точки M тела скорости v⃗_e и v⃗_r не зависят от выбора точки M на теле, а переносная угловая скорость ω_e = 0 (следовательно, a⃗_k = 0).</li>
+            <li><b>Результирующие скорость и ускорение:</b>
+              <b>v⃗_a = v⃗_e + v⃗_r</b>   и   <b>a⃗_a = a⃗_e + a⃗_r</b>.
+              Поскольку векторы v⃗_a и a⃗_a в каждый момент времени одинаковы для всех точек тела, результирующее (абсолютное) движение тела является <b>поступательным</b>.</li>
+          </ul>`
+        },
+        {
+          id: "K25", section: "kinematics", num: 25,
+          title: "Сложение вращений твёрдого тела вокруг двух пересекающихся осей",
+          formula: "ω⃗ = ω⃗₁ + ω⃗₂;     ω = √(ω₁² + ω₂² + 2·ω₁·ω₂·cos α)     (результирующая ось проходит через O)",
+          essence: "Два одновременных вращения вокруг осей, пересекающихся в точке O, складываются в одно мгновенное вращение вокруг оси, проходящей через точку O по диагонали параллелограмма векторов ω⃗₁ и ω⃗₂.",
+          details: `<ul>
+            <li><b>Постановка задачи:</b> тело вращается с угловой скоростью ω⃗₁ вокруг подвижной оси O₁z₁, которая сама вращается с угловой скоростью ω⃗₂ вокруг неподвижной оси Oz, причём обе оси пересекаются в общей точке O.</li>
+            <li><b>Доказательство:</b> точка O пересечения осей остаётся неподвижной ⇒ тело совершает сферическое движение. Скорость любой точки M:
+              v⃗_a = v⃗_e + v⃗_r = (ω⃗₂ × r⃗) + (ω⃗₁ × r⃗) = (ω⃗₁ + ω⃗₂) × r⃗ = ω⃗ × r⃗.</li>
+            <li><b>Формулировка теоремы:</b> сложение двух вращений вокруг пересекающихся осей даёт мгновенное вращение вокруг <b>мгновенной оси, проходящей через точку пересечения O</b>, с угловой скоростью, равной векторной сумме слагаемых угловых скоростей:
+              <b>ω⃗ = ω⃗₁ + ω⃗₂</b>,   модуль <b>ω = √(ω₁² + ω₂² + 2·ω₁·ω₂·cos α)</b>.</li>
+          </ul>`
+        },
+        {
+          id: "K26", section: "kinematics", num: 26,
+          title: "Сложение вращений твёрдого тела вокруг двух параллельных осей (однонаправленных и противоположно направленных; пара вращений)",
+          formula: "1) Однонапр.: ω = ω₁ + ω₂,  O₁C/O₂C = ω₂/ω₁ (внутри);\n2) Противоп.: ω = |ω₁ − ω₂| (снаружи);\n3) Пара вращ. (ω⃗₁ = −ω⃗₂): поступательное движение с v⃗ = ω⃗₁ × O₂O₁⃗",
+          essence: "Сложение параллельных вращений аналогично сложению параллельных сил; при равных противоположных угловых скоростях (пара вращений) тело движется поступательно.",
+          details: `<ul>
+            <li><b>1. Однонаправленные вращения (ω⃗₁ ⇈ ω⃗₂):</b> результирующее движение — мгновенное вращение вокруг параллельной оси C, лежащей <b>между</b> осями O₁ и O₂:
+              <b>ω = ω₁ + ω₂</b>,   расстояния делятся обратно пропорционально угловым скоростям: <b>O₁C / O₂C = ω₂ / ω₁</b>.</li>
+            <li><b>2. Противоположно направленные вращения (ω⃗₁ ↑↓ ω⃗₂, ω₁ > ω₂):</b> мгновенная ось C лежит <b>вне отрезка O₁O₂</b> со стороны большей угловой скорости ω₁:
+              <b>ω = ω₁ − ω₂</b>,   <b>O₁C / O₂C = ω₂ / ω₁</b> (направлена в сторону ω⃗₁).</li>
+            <li><b>3. Пара вращений (ω⃗₁ = −ω⃗₂, расстояние между осями d):</b>
+              Результирующая угловая скорость ω = 0; для любой точки M скорость <b>v⃗_M = ω⃗₁ × r⃗₁ + ω⃗₂ × r⃗₂ = ω⃗₁ × O₂O₁⃗</b> (не зависит от M!). Следовательно, пара вращений эквивалентна <b>мгновенно-поступательному движению</b> со скоростью <b>v = ω₁ · d</b>, перпендикулярной плоскости осей.</li>
+          </ul>`
+        },
+        {
+          id: "K27", section: "kinematics", num: 27,
+          title: "Винтовое движение твёрдого тела. Мгновенная винтовая ось",
+          formula: "v⃗_O ∥ ω⃗;   Параметр винта: p = v_O / ω;   Шаг винта: h = 2π · p = 2π · (v_O / ω);   v_M = √(v_O² + (ωR)²)",
+          essence: "Винтовое движение — сложение поступательного движения вдоль некоторой оси и вращательного движения вокруг этой же оси (мгновенной винтовой оси).",
+          details: `<ul>
+            <li><b>Определение:</b> движение АТТ, при котором оно вращается вокруг некоторой оси z с угловой скоростью ω⃗ и одновременно движется поступательно вдоль этой же оси со скоростью v⃗_O (<b>v⃗_O ∥ ω⃗</b>).</li>
+            <li><b>Параметр и шаг винта:</b>
+              • <i>Параметр винта (p):</i> отношение поступательной скорости к угловой: <b>p = v_O / ω</b> [м/рад].
+              • <i>Шаг винта (h):</i> перемещение тела вдоль оси за один полный оборот (Δφ = 2π): <b>h = 2π · p = 2π · (v_O / ω)</b>.</li>
+            <li><b>Скорость точки на расстоянии R от оси винта:</b> так как v⃗_O ⊥ v⃗_вр, модуль скорости равен <b>v_M = √(v_O² + (ω·R)²)</b>.</li>
+            <li><b>Теорема Шаля (Мгновенная винтовая ось — МВО):</b> всякое элементарное (или мгновенное) движение свободного твёрдого тела в пространстве при ω ≠ 0 можно представить как мгновенное <b>винтовое движение</b> вокруг некоторой <i>мгновенной винтовой оси</i> (на которой скорость точек минимальна и направлена вдоль ω⃗).</li>
+          </ul>`
+        },
+        {
+          id: "K28", section: "kinematics", num: 28,
+          title: "Простейшие передаточные механизмы: зубчатая, ремённая и фрикционная передачи, передаточное отношение",
+          formula: "i₁₂ = ω₁ / ω₂ = n₁ / n₂ = R₂ / R₁ = z₂ / z₁     (v_касат = ω₁·R₁ = ω₂·R₂)",
+          essence: "В простейших передачах без проскальзывания линейные скорости в зоне контакта (или на ремне) равны, поэтому угловые скорости обратно пропорциональны радиусам и числам зубьев.",
+          details: `<ul>
+            <li><b>Передаточное отношение (i₁₂):</b> отношение угловой скорости ведущего звена 1 к угловой скорости ведомого звена 2:
+              <b>i₁₂ = ω₁ / ω₂ = n₁ / n₂</b>.</li>
+            <li><b>1. Фрикционная передача (качение катков без скольжения):</b> равенство скоростей в точке контакта v = ω₁·R₁ = ω₂·R₂ даёт:
+              <b>i₁₂ = ω₁ / ω₂ = R₂ / R₁</b> (при внешнем зацеплении валы вращаются в <i>противоположные</i> стороны, при внутреннем — в <i>одну</i>).</li>
+            <li><b>2. Зубчатая передача:</b> делительные окружности катятся без скольжения (шаг зубьев одинаков: 2πR₁/z₁ = 2πR₂/z₂ ⇒ R₂/R₁ = z₂/z₁), поэтому:
+              <b>i₁₂ = ω₁ / ω₂ = R₂ / R₁ = z₂ / z₁</b>, где z₁, z₂ — числа зубьев.</li>
+            <li><b>3. Ремённая (и цепная) передача:</b> без проскальзывания все точки ремня имеют одинаковую скорость v = ω₁·R₁ = ω₂·R₂ ⇒ <b>i₁₂ = ω₁ / ω₂ = D₂ / D₁ = R₂ / R₁</b>. При открытом ремне шкивы вращаются в одну сторону, при перекрёстном — в противоположные.</li>
+          </ul>`
+        },
+        {
+          id: "K29", section: "kinematics", num: 29,
+          title: "Планетарные передачи и дифференциал (формула Виллиса)",
+          formula: "Формула Виллиса: i₁₂^H = (ω₁ − ω_H) / (ω₂ − ω_H) = ± z₂ / z₁",
+          essence: "Планетарная передача содержит зубчатые колёса с подвижными осями (сателлиты), установленные на водиле H. Расчёт выполняется методом обращения движения (формула Виллиса).",
+          details: `<ul>
+            <li><b>Устройство:</b> центральные (солнечные) колёса 1 и 2 с неподвижной общей осью, <b>водило H</b>, вращающееся вокруг той же оси, и <b>сателлиты</b>, оси которых закреплены на водиле H (сателлиты совершают плоское движение).</li>
+            <li><b>Отличие планетарной передачи от дифференциала:</b>
+              • <i>Планетарный редуктор (1 степень свободы):</i> одно из центральных колёс заторможено (например, ω₂ = 0).
+              • <i>Дифференциал (2 степени свободы):</i> оба центральных колеса подвижны (ω₁ ≠ 0, ω₂ ≠ 0; используется в мостах автомобилей).</li>
+            <li><b>Формула Виллиса (метод обращения движения):</b> мысленно сообщим всему механизму дополнительное вращение с угловой скоростью −ω_H, остановив водило H. Тогда относительное передаточное отношение равно:
+              <b>i₁₂^H = (ω₁ − ω_H) / (ω₂ − ω_H) = ± z₂ / z₁</b>
+              (знак «+» при внутреннем зацеплении, «−» при внешнем зацеплении колёс 1 и 2).</li>
+          </ul>`
+        },
+        {
+          id: "K30", section: "kinematics", num: 30,
+          title: "Кинематика кривошипно-шатунного и кулисного механизмов",
+          formula: "КШМ: x_B = r(1 − cos φ) + l(1 − cos ψ);   v_B = ω·r·sin(φ + ψ)/cos ψ;\nКулиса: v⃗_a = v⃗_e + v⃗_r,  a⃗_a = a⃗_e + a⃗_r + a⃗_k",
+          essence: "КШМ преобразует вращение кривошипа в возвратно-поступательное движение ползуна (анализ через МЦС шатуна); кулисный механизм рассчитывается теоремами сложного движения точки (Кориолиса).",
+          details: `<ul>
+            <li><b>1. Кривошипно-шатунный механизм (КШМ):</b>
+              • <i>Кривошип OA (длина r):</i> вращается вокруг оси O (v_A = ω·r ⊥ OA, a_A^n = ω²·r).
+              • <i>Шатун AB (длина l):</i> совершает плоскопараллельное движение. Его МЦС P находится на пересечении продолжения кривошипа OA и перпендикуляра к направляющей ползуна в точке B. Угловая скорость шатуна <b>ω_AB = v_A / PA</b>, скорость ползуна <b>v_B = ω_AB · PB</b>.
+              • <i>Ползун B:</i> движется прямолинейно поступательно по направляющей. Ускорение ползуна находится из уравнения <b>a⃗_B = a⃗_A^n + a⃗_A^τ + a⃗_BA^n + a⃗_BA^τ</b>.</li>
+            <li><b>2. Кулисный механизм (камень A скользит вдоль качающейся или поступательной кулисы):</b>
+              Рассчитывается методами <b>сложного движения точки A</b>:
+              • <i>Абсолютное движение:</i> движение пальца кривошипа A по окружности радиуса OA (v_a = ω_OA · OA).
+              • <i>Относительное движение:</i> скольжение камня A вдоль прорези кулисы (v⃗_r вдоль оси кулисы).
+              • <i>Переносное движение:</i> вращение или поступательное движение самой кулисы (v⃗_e, a⃗_e).
+              • Скорости связываются уравнением <b>v⃗_a = v⃗_e + v⃗_r</b>, а ускорения — теоремой Кориолиса <b>a⃗_a = a⃗_e + a⃗_r + a⃗_k</b>.</li>
+          </ul>`
+        }
+      ];
+
+      /* ======================================================================
+         СОСТОЯНИЕ И ХРАНЕНИЕ ПРОГРЕССА (LOCALSTORAGE)
+         ====================================================================== */
+      const LS_LEARNED = "vip_teormech_learned_v2";
+      const LS_ACTIVE = "vip_teormech_active_v2";
+
+      let learnedSet = new Set();
+      try {
+        const raw = JSON.parse(localStorage.getItem(LS_LEARNED) || "[]");
+        if (Array.isArray(raw)) learnedSet = new Set(raw);
+      } catch (e) {}
+
+      let activeSection = "statics"; // 'statics' | 'kinematics'
+      let activeNum = 1;             // 1..30
+      try {
+        const pos = JSON.parse(localStorage.getItem(LS_ACTIVE) || "null");
+        if (pos && (pos.section === "statics" || pos.section === "kinematics")) activeSection = pos.section;
+        if (pos && pos.num >= 1 && pos.num <= 30) activeNum = pos.num;
+      } catch (e) {}
+
+      let currentFilter = "all"; // 'all' | 'statics' | 'kinematics' | 'unlearned'
+      let searchQuery = "";
+      let viewMode = "trainer"; // 'trainer' (1 активный билет) | 'catalog' (все отфильтрованные списком)
+
+      function persistLearned() {
+        try { localStorage.setItem(LS_LEARNED, JSON.stringify(Array.from(learnedSet))); } catch (e) {}
+      }
+
+      function persistActive() {
+        try { localStorage.setItem(LS_ACTIVE, JSON.stringify({ section: activeSection, num: activeNum })); } catch (e) {}
+      }
+
+      function toggleTicketLearned(id) {
+        if (learnedSet.has(id)) {
+          learnedSet.delete(id);
+        } else {
+          learnedSet.add(id);
+        }
+        persistLearned();
+        syncAllViews();
+      }
+
+      /* ======================================================================
+         ОБНОВЛЕНИЕ ИНТЕРФЕЙСА ПК / СМАРТФОНА
+         ====================================================================== */
+      const gridStatics = document.getElementById("gridStatics");
+      const gridKinematics = document.getElementById("gridKinematics");
+      const cardsMount = document.getElementById("cardsMount");
+      const progressText = document.getElementById("progressText");
+      const progressBarFill = document.getElementById("progressBarFill");
+      const statProgressLabel = document.getElementById("statProgressLabel");
+      const kinProgressLabel = document.getElementById("kinProgressLabel");
+      const trainerNavBtns = document.getElementById("trainerNavBtns");
+
+      function updateProgressBars() {
+        const total = learnedSet.size;
+        let sCount = 0;
+        let kCount = 0;
+        learnedSet.forEach(id => {
+          if (id.startsWith("S")) sCount++;
+          if (id.startsWith("K")) kCount++;
+        });
+        progressText.textContent = `Выучено: ${total} / 60`;
+        progressBarFill.style.width = `${Math.round((total / 60) * 100)}%`;
+        statProgressLabel.textContent = `${sCount}/30`;
+        kinProgressLabel.textContent = `${kCount}/30`;
+      }
+
+      function renderSidebarGrids() {
+        gridStatics.innerHTML = "";
+        gridKinematics.innerHTML = "";
+
+        TICKETS.forEach(t => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          const isCurrent = (t.section === activeSection && t.num === activeNum);
+          const isLearned = learnedSet.has(t.id);
+
+          btn.className = "ticket-cell"
+            + (isCurrent ? " is-active" : "")
+            + (isLearned ? " is-learned" : "");
+          btn.textContent = t.num;
+          btn.title = `${t.section === "statics" ? "Статика" : "Кинематика"} №${t.num}: ${t.title}`;
+
+          btn.addEventListener("click", () => {
+            activeSection = t.section;
+            activeNum = t.num;
+            persistActive();
+
+            // Если в каталоге билет скрыт поиском/фильтром — переключаем на тренажёр или сбрасываем поиск
+            if (viewMode === "catalog" && (searchQuery || currentFilter !== "all")) {
+              viewMode = "trainer";
+              updateViewModeButtons();
+            }
+            syncAllViews();
+            if (viewMode === "catalog") {
+              const target = document.getElementById("ticket-" + t.id);
+              if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+            }
+          });
+
+          if (t.section === "statics") {
+            gridStatics.appendChild(btn);
+          } else {
+            gridKinematics.appendChild(btn);
+          }
+        });
+      }
+
+      function renderTicketCardHTML(t, isFeatured) {
+        const isLearned = learnedSet.has(t.id);
+        const secLabel = t.section === "statics" ? `Статика • Вопрос ${t.num}` : `Кинематика • Вопрос ${t.num}`;
+
+        return `
+          <article class="exam-card ${isFeatured ? "featured-card" : ""} ${isLearned ? "learned-card" : ""}" id="ticket-${t.id}" data-section="${t.section}">
+            <div class="card-top-meta">
+              <div>
+                <span class="sec-pill ${t.section}">${secLabel}</span>
+                <h2 class="card-title">${t.num}. ${t.title}</h2>
+              </div>
+              <button type="button" class="btn-learn ${isLearned ? "is-checked" : ""}" data-learn-id="${t.id}">
+                ${isLearned ? "✓ Выучено" : "○ Выучить"}
+              </button>
+            </div>
+
+            <div class="formula-panel">${t.formula.replace(/\n/g, "<br>")}</div>
+            <div class="essence-box">${t.essence}</div>
+            <div class="card-body">${t.details}</div>
+            ${t.schema ? `<div class="ascii-diagram">${t.schema}</div>` : ""}
+          </article>
+        `;
+      }
+
+      function renderDesktopMain() {
+        const q = searchQuery.trim().toLowerCase();
+
+        // Если введён поисковый запрос или выбран фильтр — показываем отфильтрованный список
+        if (viewMode === "catalog" || q.length > 0 || currentFilter !== "all") {
+          trainerNavBtns.style.display = (viewMode === "trainer" && !q && currentFilter === "all") ? "flex" : "none";
+
+          const list = TICKETS.filter(t => {
+            if (currentFilter === "statics" && t.section !== "statics") return false;
+            if (currentFilter === "kinematics" && t.section !== "kinematics") return false;
+            if (currentFilter === "unlearned" && learnedSet.has(t.id)) return false;
+
+            if (q) {
+              const hay = `${t.num} ${t.title} ${t.formula} ${t.essence} ${t.details}`.toLowerCase();
+              return hay.includes(q);
+            }
+            return true;
+          });
+
+          if (list.length === 0) {
+            cardsMount.innerHTML = `
+              <div class="empty-results">
+                <h3>Билеты не найдены</h3>
+                <p>Попробуйте изменить поисковый запрос или выбрать другой фильтр.</p>
+              </div>`;
+            return;
+          }
+
+          cardsMount.innerHTML = list.map(t => renderTicketCardHTML(t, false)).join("");
+          return;
+        }
+
+        // Режим тренажёра (один выбранный билет)
+        trainerNavBtns.style.display = "flex";
+        const currentTicket = TICKETS.find(t => t.section === activeSection && t.num === activeNum) || TICKETS[0];
+        cardsMount.innerHTML = renderTicketCardHTML(currentTicket, true);
+      }
+
+      cardsMount.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-learn-id]");
+        if (btn) {
+          toggleTicketLearned(btn.getAttribute("data-learn-id"));
+        }
+      });
+
+      /* Переключение режима «Тренажёр / Все билеты» */
+      const modeTrainerBtn = document.getElementById("modeTrainerBtn");
+      const modeCatalogBtn = document.getElementById("modeCatalogBtn");
+
+      function updateViewModeButtons() {
+        modeTrainerBtn.classList.toggle("active", viewMode === "trainer");
+        modeCatalogBtn.classList.toggle("active", viewMode === "catalog");
+      }
+
+      modeTrainerBtn.addEventListener("click", () => {
+        viewMode = "trainer";
+        currentFilter = "all";
+        searchQuery = "";
+        document.getElementById("searchInput").value = "";
+        document.getElementById("clearSearchBtn").style.display = "none";
+        updateFilterButtons();
+        updateViewModeButtons();
+        syncAllViews();
+      });
+
+      modeCatalogBtn.addEventListener("click", () => {
+        viewMode = "catalog";
+        updateViewModeButtons();
+        syncAllViews();
+      });
+
+      /* Кнопки навигации тренажёра */
+      document.getElementById("prevTicketBtn").addEventListener("click", () => {
+        if (activeNum > 1) {
+          activeNum--;
+        } else {
+          activeSection = activeSection === "statics" ? "kinematics" : "statics";
+          activeNum = 30;
+        }
+        persistActive();
+        syncAllViews();
+      });
+
+      document.getElementById("nextTicketBtn").addEventListener("click", () => {
+        if (activeNum < 30) {
+          activeNum++;
+        } else {
+          activeSection = activeSection === "statics" ? "kinematics" : "statics";
+          activeNum = 1;
+        }
+        persistActive();
+        syncAllViews();
+      });
+
+      document.getElementById("randomTicketBtn").addEventListener("click", () => {
+        const pool = TICKETS.filter(t => !learnedSet.has(t.id));
+        const source = pool.length > 0 ? pool : TICKETS;
+        const pick = source[Math.floor(Math.random() * source.length)];
+        activeSection = pick.section;
+        activeNum = pick.num;
+        persistActive();
+        syncAllViews();
+      });
+
+      /* Поиск и фильтры */
+      const searchInput = document.getElementById("searchInput");
+      const clearSearchBtn = document.getElementById("clearSearchBtn");
+      const filterGroup = document.getElementById("filterGroup");
+
+      function updateFilterButtons() {
+        filterGroup.querySelectorAll(".filter-btn").forEach(btn => {
+          btn.classList.toggle("active", btn.getAttribute("data-filter") === currentFilter);
+        });
+      }
+
+      searchInput.addEventListener("input", () => {
+        searchQuery = searchInput.value;
+        clearSearchBtn.style.display = searchQuery ? "block" : "none";
+        renderDesktopMain();
+      });
+
+      clearSearchBtn.addEventListener("click", () => {
+        searchQuery = "";
+        searchInput.value = "";
+        clearSearchBtn.style.display = "none";
+        renderDesktopMain();
+        searchInput.focus();
+      });
+
+      filterGroup.addEventListener("click", (e) => {
+        const btn = e.target.closest(".filter-btn");
+        if (!btn) return;
+        currentFilter = btn.getAttribute("data-filter");
+        if (currentFilter !== "all") {
+          viewMode = "catalog";
+          updateViewModeButtons();
+        }
+        updateFilterButtons();
+        renderDesktopMain();
+      });
+
+      /* ======================================================================
+         УЛЬТРА-ТЁМНЫЙ РЕЖИМ «GALAXY WATCH OLED (#000000)»
+         ====================================================================== */
+      const watchDrawer = document.getElementById("watchDrawer");
+      const watchGrid30 = document.getElementById("watchGrid30");
+      const watchTicketMount = document.getElementById("watchTicketMount");
+      const wToggleGridBtn = document.getElementById("wToggleGridBtn");
+      const wBtnStatics = document.getElementById("wBtnStatics");
+      const wBtnKinematics = document.getElementById("wBtnKinematics");
+
+      function setWatchMode(active) {
+        document.body.classList.toggle("watch-mode", active);
+        if (active) {
+          syncAllViews();
+          window.scrollTo(0, 0);
+        }
+      }
+
+      function renderWatchDrawer() {
+        watchGrid30.innerHTML = "";
+        for (let i = 1; i <= 30; i++) {
+          const id = (activeSection === "statics" ? "S" : "K") + i;
+          const cell = document.createElement("button");
+          cell.type = "button";
+          cell.className = "w-cell"
+            + (i === activeNum ? " active" : "")
+            + (learnedSet.has(id) ? " learned" : "");
+          cell.textContent = i;
+          cell.addEventListener("click", () => {
+            activeNum = i;
+            persistActive();
+            watchDrawer.classList.remove("is-open");
+            syncAllViews();
+            window.scrollTo(0, 0);
+          });
+          watchGrid30.appendChild(cell);
+        }
+      }
+
+      function renderWatchTicket() {
+        const t = TICKETS.find(item => item.section === activeSection && item.num === activeNum) || TICKETS[0];
+        const isLearned = learnedSet.has(t.id);
+        const secUpper = t.section === "statics" ? "СТАТИКА" : "КИНЕМАТИКА";
+
+        wBtnStatics.classList.toggle("active", activeSection === "statics");
+        wBtnKinematics.classList.toggle("active", activeSection === "kinematics");
+        wToggleGridBtn.textContent = `№ ${activeNum}/30 ${watchDrawer.classList.contains("is-open") ? "▴" : "▾"}`;
+
+        watchTicketMount.setAttribute("data-wsec", t.section);
+        watchTicketMount.innerHTML = `
+          <div class="w-meta-line">
+            <span class="w-sec-label">${secUpper} • БИЛЕТ ${t.num}</span>
+            <button type="button" class="w-check-btn ${isLearned ? "checked" : ""}" id="wLearnToggleBtn">
+              ${isLearned ? "✓ Выучен" : "○ Учить"}
+            </button>
+          </div>
+          <h1 class="w-title">${t.num}. ${t.title}</h1>
+          <div class="w-formula">${t.formula.replace(/\n/g, "<br>")}</div>
+          <div class="w-essence">${t.essence}</div>
+          <div class="w-details">${t.details}</div>
+          ${t.schema ? `<div class="w-diagram">${t.schema}</div>` : ""}
+        `;
+
+        const wLearnBtn = document.getElementById("wLearnToggleBtn");
+        if (wLearnBtn) {
+          wLearnBtn.addEventListener("click", () => toggleTicketLearned(t.id));
+        }
+      }
+
+      function syncAllViews() {
+        updateProgressBars();
+        renderSidebarGrids();
+        renderDesktopMain();
+        renderWatchDrawer();
+        renderWatchTicket();
+      }
+
+      /* События режима часов */
+      wBtnStatics.addEventListener("click", () => {
+        activeSection = "statics";
+        persistActive();
+        syncAllViews();
+        window.scrollTo(0, 0);
+      });
+
+      wBtnKinematics.addEventListener("click", () => {
+        activeSection = "kinematics";
+        persistActive();
+        syncAllViews();
+        window.scrollTo(0, 0);
+      });
+
+      wToggleGridBtn.addEventListener("click", () => {
+        watchDrawer.classList.toggle("is-open");
+        wToggleGridBtn.textContent = `№ ${activeNum}/30 ${watchDrawer.classList.contains("is-open") ? "▴" : "▾"}`;
+      });
+
+      document.getElementById("wPrevBtn").addEventListener("click", () => {
+        if (activeNum > 1) {
+          activeNum--;
+        } else {
+          activeSection = activeSection === "statics" ? "kinematics" : "statics";
+          activeNum = 30;
+        }
+        persistActive();
+        syncAllViews();
+        window.scrollTo(0, 0);
+      });
+
+      document.getElementById("wNextBtn").addEventListener("click", () => {
+        if (activeNum < 30) {
+          activeNum++;
+        } else {
+          activeSection = activeSection === "statics" ? "kinematics" : "statics";
+          activeNum = 1;
+        }
+        persistActive();
+        syncAllViews();
+        window.scrollTo(0, 0);
+      });
+
+      document.getElementById("openWatchModeBtn").addEventListener("click", () => {
+        setWatchMode(true);
+      });
+
+      document.getElementById("wBackToPcBtn").addEventListener("click", () => {
+        setWatchMode(false);
+        if (window.location.hash === "#watch") {
+          history.replaceState(null, "", window.location.pathname + window.location.search);
+        }
+      });
+
+      /* Горизонтальные свайпы на экране часов */
+      let swipeStartX = 0;
+      let swipeStartY = 0;
+      const watchContainer = document.getElementById("watchContainer");
+
+      watchContainer.addEventListener("touchstart", (e) => {
+        if (e.changedTouches && e.changedTouches.length > 0) {
+          swipeStartX = e.changedTouches[0].clientX;
+          swipeStartY = e.changedTouches[0].clientY;
+        }
+      }, { passive: true });
+
+      watchContainer.addEventListener("touchend", (e) => {
+        if (!e.changedTouches || e.changedTouches.length === 0) return;
+        const dx = e.changedTouches[0].clientX - swipeStartX;
+        const dy = e.changedTouches[0].clientY - swipeStartY;
+        if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+          if (dx < 0) {
+            document.getElementById("wNextBtn").click();
+          } else {
+            document.getElementById("wPrevBtn").click();
+          }
+        }
+      }, { passive: true });
+
+      /* Инициализация и автоопределение часов (<= 450px или #watch) */
+      syncAllViews();
+
+      if (window.innerWidth <= 450 || window.location.hash === "#watch") {
+        setWatchMode(true);
+      }
+
+      window.addEventListener("hashchange", () => {
+        if (window.location.hash === "#watch") {
+          setWatchMode(true);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
